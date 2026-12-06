@@ -17,6 +17,7 @@ USER_AGENT = (
 )
 DEFAULT_MAXLAG = 5
 DEFAULT_TIMEOUT = 30.0
+_EXPAND_SEP = "\n@@tf2-wiki-mcp-sep@@\n"
 
 
 logger = logging.getLogger(__name__)
@@ -116,3 +117,27 @@ class WikiClient:
         if parse is None:
             return None
         return {"title": parse.get("title", page), "text": html_to_text(parse.get("text") or "")}
+
+    async def expand_templates(self, snippets: list[str], *, title: str | None = None) -> list[str]:
+        """Expand several wikitext snippets in one `action=expandtemplates` call.
+
+        `title` sets the page context (`{{PAGENAME}}` etc.). Returns the expanded
+        wikitext of each snippet, in order; raises WikiError if they can't be
+        split back apart.
+        """
+        if not snippets:
+            return []
+        params: dict[str, Any] = {"title": title} if title else {}
+        data = await self.query(
+            action="expandtemplates",
+            prop="wikitext",
+            text=_EXPAND_SEP.join(snippets),
+            **params,
+        )
+        expanded = data.get("expandtemplates", {}).get("wikitext", "")
+        parts = expanded.split(_EXPAND_SEP)
+        if len(parts) != len(snippets):
+            raise WikiError(
+                f"expandtemplates returned {len(parts)} parts for {len(snippets)} snippets"
+            )
+        return parts

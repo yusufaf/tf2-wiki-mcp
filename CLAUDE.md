@@ -29,6 +29,7 @@ src/tf2_wiki_mcp/
   tools/tf2.py         # get_weapon_stats, list_class_loadout, get_cosmetic, list_event_items, get_patch_notes
   parsers/infobox.py   # wikitext template -> dict of params
   parsers/weapon.py    # infobox params -> structured weapon stats
+  parsers/damage.py    # {{Damage table}} -> damage / healing / function_times groups
   parsers/html_text.py # rendered page HTML -> plain text
 ```
 
@@ -42,7 +43,7 @@ src/tf2_wiki_mcp/
 
 **The wiki has no TextExtracts extension.** `prop=extracts` is ignored there (check `meta=siteinfo&siprop=extensions` before relying on any extension's API). Plain text comes from `WikiClient.page_text()`, which renders via `action=parse` and runs `parsers/html_text.py`; it drops page chrome (infobox sidebar, navboxes, 3D viewer, TOC) but keeps collapsed tables and galleries, which hold real content on some pages; headings come out as `##`, table rows as `cell | cell`.
 
-**Parsing is two-stage: wikitext → params → stats.** `parsers/infobox.py` uses `mwparserfromhell` to pull a template's parameters into a flat dict. `parsers/weapon.py` then interprets those params. This split matters because wiki editors rename and reorder infobox params constantly — a break is almost always in the interpretation stage, not the extraction stage, and the two are separately testable. `tests/test_parsers.py` runs on captured wikitext fixtures, so parser changes are verifiable without touching the network.
+**Parsing is two-stage: wikitext → params → stats.** `parsers/infobox.py` uses `mwparserfromhell` to pull a template's parameters into a flat dict. `parsers/weapon.py` and `parsers/damage.py` then interpret those params, cleaning each value with `plain_value()` (`_resolve_template` decides what a template like `{{tooltip|10.5|Point blank}}` becomes — hover text is kept inline because a model can't hover). Numbers live in `{{Damage table}}`, not the infobox, and stay strings with units (`"0.625 s"`, `"11-105"`). Infobox `{{attribute|...}}` values are code names, so `get_weapon_stats` renders them with one batched `WikiClient.expand_templates()` call. This split matters because wiki editors rename and reorder infobox params constantly — a break is almost always in the interpretation stage, not the extraction stage, and the two are separately testable. `tests/test_parsers.py` runs on captured wikitext fixtures, so parser changes are verifiable without touching the network.
 
 **Content is fetched live, never cached.** Wiki content changes (patch notes especially), and staleness is worse than latency here.
 

@@ -2,12 +2,17 @@
 
 from __future__ import annotations
 
+import logging
 from typing import Any, Literal
 
 from fastmcp import FastMCP
 
-from ..client import WikiClient
+from ..client import WikiClient, WikiError
+from ..parsers.damage import parse_damage_table
+from ..parsers.infobox import plain_value
 from ..parsers.weapon import extract_weapon_stats
+
+logger = logging.getLogger(__name__)
 
 CLASS_CATEGORY = {
     "scout": "Category:Scout",
@@ -30,17 +35,37 @@ ClassName = Literal[
 def register(mcp: FastMCP, client: WikiClient) -> None:
     @mcp.tool
     async def get_weapon_stats(weapon_name: str) -> dict[str, Any]:
-        """Fetch a weapon page and return structured stats parsed from its infobox.
+        """Fetch a weapon page and return its structured stats.
 
-        Returns damage, rate-of-fire, reload, clip size, attributes (+/- effects), etc.
+        `stats` comes from the item infobox: slot, classes, ammo, reload style,
+        release, and `attributes` (effect: positive/negative/neutral, text).
+        `damage` comes from the page's damage table: base / ramp-up / fall-off /
+        crit damage, healing rates, and `function_times` (attack interval,
+        reload). Values keep their units, e.g. "0.625 s", "6 / pellet".
         """
         parse = await client.parse(weapon_name, prop="wikitext") or {}
+        title = parse.get("title", weapon_name)
         wikitext = parse.get("wikitext") or ""
         stats = extract_weapon_stats(wikitext)
+        damage = parse_damage_table(wikitext)
+        if stats and stats.get("attributes"):
+            attributes = stats["attributes"]
+            markups = [a["markup"] for a in attributes]
+            try:
+                expanded = await client.expand_templates(markups, title=title)
+            except WikiError:
+                # Rendering is enrichment; keep the parsed stats and damage.
+                logger.warning("Attribute expansion failed for %s", title, exc_info=True)
+                expanded = markups
+            stats["attributes"] = [
+                {"effect": a["effect"], "text": plain_value(text)}
+                for a, text in zip(attributes, expanded)
+            ]
         return {
-            "title": parse.get("title", weapon_name),
+            "title": title,
             "stats": stats,
-            "found": stats is not None,
+            "damage": damage,
+            "found": stats is not None or damage is not None,
         }
 
     @mcp.tool

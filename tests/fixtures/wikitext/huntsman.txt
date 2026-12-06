@@ -1,0 +1,320 @@
+{{Item infobox
+| type           = weapon
+| image          = Huntsman.png
+| 3d-image-1     = Huntsman
+| 3d-image-2     = Arrow
+| 3d-image-3     = Huntsman Festivized
+| 3d-image-5     = Huntsman Festive
+| 3d-image-7     = Arrow Festive
+| 3d-button-1    = default_half
+| 3d-button-2    = default_half
+| 3d-button-3    = colored_pair
+| 3d-button-5    = colored_pair
+| 3d-button-7    = default
+| 3d-viewname-1  = Default
+| 3d-viewname-2  = Projectile
+| 3d-viewname-3  = Festivized
+| 3d-viewname-5  = Festive
+| 3d-viewname-7  = Festive Projectile
+| kill-icon-2    = huntsman headshot
+| kill-icon-3    = flaming huntsman
+| kill-icon-4    = flaming huntsman afterburn
+| kill-icon-5    = flaming huntsman headshot
+| kill-icon-6    = arrow stab
+| kill-tooltip-6 = Taunting
+| used-by        = [[Sniper]]
+| slot           = primary
+| released       = {{Patch name|5|21|2009}}
+| released-major = Sniper vs. Spy Update
+| availability   = {{avail|unlock|drop|craft|purchase|crate8|crate40-strange|crate52-festive|collectors}}
+| marketable     = yes
+| numbered       = no
+| medieval       = yes
+| ammo-loaded    = 1
+| ammo-carried   = 12
+| reload         = Single
+| loadout        = yes
+  | item-kind    = {{item kind|Bow}}
+  | item-level   = 10
+}}
+
+{{Quotation|'''Huntsman''' publicity blurb|Any experienced {{botignore|sniper}} will tell you how irritating it is when your targets keep moving around. The question is how to stop these cheaters from wind-sprinting around like they own the place. And the answer is to pin them to a wall. How? With arrows!}}
+
+The '''Huntsman''' is an unlockable [[Weapons#sniperprimary|primary weapon]] for the [[Sniper]]. It is a wooden recurve bow held together with black tape. When the Huntsman is equipped, the Sniper carries arrows in the quiver strapped to his back.
+
+Unlike the Sniper's other primary weapons, which fire [[hitscan|bullets]], the Huntsman fires arrow [[projectiles]]. Holding the primary fire button {{DK|MOUSE1}} draws the bow and begins charging a shot. Releasing primary fire launches the arrow. The longer primary fire is held, the greater the charge and the more damage and speed the arrow has. Fully charging a shot takes 1 second, and the player can hold that charge by keeping the primary fire button held. However, if a charge is held for more than 5 seconds, the Sniper's arm begins to shake with tension, and the arrow flies wide of the crosshair and deals minimum damage when fired. Pressing the alt-fire button {{DK|MOUSE2|link=no}} cancels a charge without shooting the arrow.
+
+Because arrows are projectiles, there are several considerations when using the Huntsman that are not shared by the Sniper's other primary weapons. Arrows, unlike bullets, take time to reach their targets and are subject to gravity. This means that long-distance combat is more difficult, due to needing to account for the travel time and arc of the arrows with each shot. Uncharged arrows travel around 1800 [[Hammer unit]]s per second; a fully charged shot increases the arrow's speed by around 45% to 2600 Hammer units per second. A fully charged shot also decreases the gravity of the arrow to a fifth of an uncharged arrow's gravity, going from 0.5 to 0.1. Arrows also have a larger hitbox than bullets. Like most other projectiles, arrows can be deflected by a [[Pyro]]'s [[compression blast]].
+
+Compared to the [[Sniper Rifle]], the Huntsman carries less ammo, deals less damage on fully-charged shots, and lacks a scope. However, it also charges its shots faster, and allows the Sniper to move faster while charging (53% of normal movement speed, compared to the Sniper Rifle's 27%). The Huntsman's shots can also be charged whilst the Sniper is falling or jumping, and the weapon can be fired in midair. In addition, [[headshot]] kills scored with the Huntsman net a total of 2 points, as compared to the 1.5 points obtained from a headshot kill using the Sniper Rifle.
+
+A friendly Pyro can set fire to the Huntsman's arrows with any of their [[Pyro#Primary|flamethrowers]]. Enemies struck by a flaming arrow are [[Fire|set on fire]]. However, Pyros do not get kill assists for lighting a Sniper's arrow. A charge can be cancelled without losing the lit arrow; switching weapons, however, douses the arrow. Some map elements, such as the torches on [[DeGroot Keep]] or the flaming barrels on [[Coal Pit]] and [[Devastation]], can also light arrows on fire. Submerging in [[water]] does not extinguish a lit arrow. If an arrow passes within 120 Hammer units,<ref>game\client\tf\c_tf_projectile_arrow.cpp:L36</ref> it makes a woosh sound. <!-- NOTE: 4 different wooshing sounds are used, so adding one to the article would be too little, it's best to leave it out -->
+
+Enemies killed with an arrow while near a solid surface (such as a wall) have their [[ragdoll|corpse]] pinned to it by the arrow.
+
+[[Taunts|Taunting]] with the Huntsman equipped results in the [[Arrow Stab]] kill taunt.
+
+The Huntsman is automatically given to any player who obtains 5 [[Sniper achievements]].
+
+== {{heading|Damage and function times}} ==
+{{Damage table
+| type             = [[Projectiles|Projectile]]
+| damagetype       = Bullet
+| rangetype        = Ranged
+
+| damage           = yes
+|  base            = <div style="float:left">{{tooltip|0%|0% charge}}:</div> 50<br/><div style="float:left">100%:</div> 120
+|  crit            = <div style="float:left">0%:</div> 150<br/><div style="float:left">100%:</div> 360
+|  minicrit        = <div style="float:left">0%:</div> 68<br/><div style="float:left">100%:</div> 162
+
+| function times   = yes
+|  attack interval = 1.94 s
+|  aim fatigue     = 5.0 s
+|  max charge time = 1.0 s
+}}
+
+== {{heading|Item set}} ==
+{{Set|Dual-Purpose Fruit}}
+:''Note: The attributes are hidden until both items are equipped.''
+:''This set does not affect gameplay, as its description is meant to be a joke.''
+
+{{Weapon Demonstration}}
+
+== {{heading|Crafting}} ==
+{{See also|Crafting}}
+
+=== {{heading|Blueprint}} ===
+{{Blueprint | autoresult = Sniper Primary}}
+
+=== {{heading|As a crafting ingredient}} ===
+{{Blueprint
+| ingredient-1 = Huntsman
+| ingredient-2 = Reclaimed Metal
+| result = Sydney Sleeper
+}}
+{{Blueprint
+| ingredient-1 = Huntsman
+| ingredient-2 = Dead Ringer
+| result = Tribalman's Shiv
+}}
+{{Blueprint
+| ingredient-1 = Huntsman
+| ingredient-2 = Scrap Metal
+| ingredient-2-amount = 2
+| result = Crusader's Crossbow
+}}
+{{Blueprint
+| ingredient-1 = Huntsman
+| ingredient-2 = Refined Metal
+| ingredient-2-amount = 4
+| result = Fruit Shoot
+}}
+{{Blueprint
+ | ingredient-1 = Huntsman
+ | ingredient-2 = Reclaimed Metal
+ | ingredient-3 = Bazaar Bargain
+ | result = Classic
+}}
+
+== {{heading|Strange variant}} ==
+{{Strange item info
+ | item-type = {{item kind|Bow}}
+ | rankson = kills
+ | can deal taunt damage = yes
+ | rankson2 =
+ | festive = yes
+ | can deal damage = yes
+ | can deal gib damage = no
+ | can headshot = yes
+ | can reflect projectiles = no
+ | can deal posthumous damage = yes
+ | can extinguish = no
+ | can deal taunt damage = yes
+ | can deal long range damage = yes
+ | notes = 
+}}
+
+== {{heading|Related achievements}} ==
+=== {{Class link|Sniper}} ===
+{{Achievement table
+| 1 = {{Show achievement|Sniper|Beaux and Arrows}}
+      {{Show achievement|Sniper|Dead Reckoning}}
+      {{Show achievement|Sniper|Dropped Dead}}
+      {{Show achievement|Sniper|Jumper Stumper}}
+| 2 = {{Show achievement|Sniper|Pincushion}}
+      {{Show achievement|Sniper|Robbin' Hood}}
+      {{Show achievement|Sniper|Shafted}}
+      {{Show achievement|Sniper|William Tell Overkill}}
+}}
+
+== {{heading|Update history}} ==
+{{Update history|
+'''{{Patch name|5|21|2009|major=Sniper vs. Spy Update}}'''
+* The Huntsman was added to the game.
+
+'''{{Patch name|5|29|2009}}'''
+* Fixed players killed by flaming arrows not showing the appropriate [[kill icon]].
+
+'''{{Patch name|6|8|2009}}'''
+* Fixed the Huntsman drawing a muzzle flash under lagged conditions.
+
+'''{{Patch name|6|23|2009}}'''
+* Critical arrows now have a trail and correctly deal enhanced damage.
+* The Huntsman now defaults to be right handed.
+* Friendly arrows will no longer trigger the near miss sound on you.
+
+'''{{Patch name|8|13|2009|major=Classless Update}}'''
+* Fixed a couple of issues with the way critboosts affected the Huntsman.
+* Fixed an exploit where you could reload this weapon faster than intended.
+
+'''{{Patch name|9|15|2009}}'''
+* Fixed Sniper using the reference pose if he has the Huntsman deployed when his team loses.
+* Fixed Huntsman not firing Crit arrows when the Sniper is critboosted.
+* Fixed being able to fire the Huntsman under water if you jump into the water with the arrow charged.
+
+'''{{Patch name|12|18|2009}}'''
+* Fixed a client crash related to arrows.
+
+'''{{Patch name|4|28|2010}}'''
+* Removed restriction that arrows need to be aimed before they can be lit by a Pyro. 
+* Bow can now be lowered without losing the lit arrow. 
+* Changed bow so you can start charging it while you're jumping, but you can't fire until you're on the ground. 
+* Fixed bug where flame effect would get stuck on if you change weapons with a lit arrow.
+
+'''{{Patch name|5|20|2010|major=Second Community Contribution Update}}'''
+* {{Undocumented}} The Huntsman was added to the [[crafting]] blueprint for the [[Tribalman's Shiv]].
+
+'''{{Patch name|9|30|2010|major=Mann-Conomy Update}}'''
+* {{Undocumented}} The Huntsman was added to the crafting blueprint for the [[Sydney Sleeper]].
+
+'''{{Patch name|11|19|2010}}'''
+* Fixed not being able to light arrows after the first arrow is fired unless they're drawn back.
+
+'''{{Patch name|12|17|2010|major=Australian Christmas}}'''
+* Fixed the arrow burning effect getting stuck on if player changed class in a respawn room with arrow lit.
+
+'''{{Patch name|12|21|2010}}'''
+* {{Undocumented}} The Huntsman was added to the crafting blueprint for the [[Crusader's Crossbow]].
+
+'''{{Patch name|1|19|2011}}'''
+* Fixed being able to attack teammates using pumpkin bombs and arrows fired.
+* Updated model with optimizations and [[Level of detail|LODs]].
+
+'''{{Patch name|3|15|2011}}'''
+* {{Undocumented}} The crafting cost for the Crusader's Crossbow was reduced from two Reclaimed Metal and Huntsman to two Scrap Metal and Huntsman.
+
+'''{{Patch name|5|5|2011|major=Replay Update}}'''
+* {{Undocumented}} Added a voice response for the [[Arrow Stab]] taunt.
+
+'''{{Patch name|6|3|2011}}'''
+* Added new community contributed response rules to the Huntsman.
+
+'''{{Patch name|3|1|2012}}'''
+* Refined Huntsman recoil forces.
+
+'''{{Patch name|3|22|2012}}'''
+* {{Undocumented}} Added [[Strange]] Quality.
+
+'''{{Patch name|5|3|2012}}'''
+* {{Undocumented}} Added the [[Dual-Purpose Fruit]] set.
+* {{Undocumented}} The Huntsman was added to the crafting blueprint for the [[Fruit Shoot]].
+
+'''{{Patch name|10|17|2012}}'''
+* Fixed floating arrows on carried objects.
+
+'''{{Patch name|12|20|2012|major=Mecha Update}}'''
+* Added [[Festive weapons|Festive]] variant.
+
+'''{{Patch name|12|21|2012}}'''
+* Fixed Festive Huntsman arrows using incorrect hit boxes.
+
+'''{{Patch name|1|8|2013}}'''
+* Fixed Festive Huntsman not completing a set when equipped.
+
+'''{{Patch name|1|16|2013}}'''
+* Added The Festive Huntsman to the list of items allowed in [[Medieval Mode]].
+
+'''{{Patch name|4|1|2014}}
+* Fixed the Huntsman charge bar being misaligned.
+
+'''{{Patch name|7|30|2014}}'''
+* Fixed the Huntsman not firing after being charged in the air and landing on the ground while using cl_autoreload.
+
+'''{{Patch name|7|3|2015}}'''
+* Fixed an issue that prevented Huntsman arrows from damaging enemy Engineer buildings.
+
+'''{{Patch name|12|17|2015|major=Tough Break Update}}'''
+* {{Undocumented}} Changed attribute:
+** {{Undocumented}} Snipers can now fire the Huntsman mid-air.
+
+'''{{Patch name|10|24|2017}}'''
+* Fixed the afterburn duration for the Huntsman.
+
+'''{{Patch name|11|15|2021}}'''
+* Fixed a sound bug.
+
+'''{{Patch name|6|21|2022}}'''
+* Fixed an exploit with the Huntsman in which a player could change loadout to negate the speed debuff when charged.
+
+'''{{Patch name|12|14|2022}}'''
+* Fixed Huntsman registering headshots when arrows go through other entities.
+
+'''{{Patch name|10|10|2024|num=1|major=Scream Fortress 2024}}'''
+* Fixed the reload speed [[Upgrade Station|attribute]] in [[Mann vs. Machine]] not scaling projectile speed and gravity correctly for the Huntsman (community fix from Marxvee).
+* Fixed the damage bonus attribute in Mann vs. Machine not scaling correctly for the Huntsman (community fix from Marxvee).
+
+'''{{Patch name|5|1|2025}}'''
+* Fixed prediction for jumping when The Huntsman is charged/released (GitHub fix from wgetJane).
+
+'''{{Patch name|12|9|2025|major=Smissmas 2025}}'''
+* Added [[Festivizer|Festivized]] variant.
+
+'''Unknown patch'''
+* The Huntsman can now fire underwater.
+}}
+
+== {{heading|Bugs}} ==
+* While having the Huntsman or [[Fortified Compound]] equipped, it is possible to still use the Arrow Stab [[Taunts|taunt]] while [[stun]]ned. The taunt's animation is not played, but the Sniper still says the taunt's line "Stab, Stab, Stab", and can still kill a nearby enemy player by moving the camera towards them before taunting.
+* Lit arrows are not extinguished when going underwater.
+* With a lit arrow, the fire particle stays when performing [[Taunts#Special taunts|special taunts]].
+* Pressing primary and secondary fire at the same time causes the animation of letting go of the arrow without firing it to play on repeat.
+
+== {{heading|Trivia}} ==
+* The Huntsman's view model was originally left-handed.
+* When first revealed, the Huntsman was to have eighteen arrows. Five were removed for unknown reasons.<ref>https://www.teamfortress.com/sniper_vs_spy/day01_english.htm</ref>
+* The concept of lighting the Huntsman's arrows on fire was not in the original design. The ability was added after the item was shown to the public based on community feedback.<ref>[https://web.archive.org/web/20190322134806/https://gamasutra.com/view/news/164922/GDC_2012_How_Valve_made_Team_Fortress_2_freetoplay.php GDC 2012: How Valve made ''Team Fortress 2'' free-to-play]</ref>
+* In the files, the Huntsman is referred to as {{code|tf_weapon_compound_bow}}. This is incorrect, as the Huntsman is not a compound bow, but rather a recurve bow.
+
+== {{heading|Gallery}} ==
+<gallery>
+File:Huntsman 1st person.png|First-person view.
+File:Huntsman drawn 1st person.png|First-person view with arrow drawn.
+File:Festive Huntsman 1st person red.png|[[RED]] [[Festive weapons|Festive]] variant.
+File:Festive Huntsman 1st person blu.png|[[BLU]] Festive variant.
+File:Festive Huntsman Drawn 1st person red.png|RED Festive variant with arrow drawn.
+File:Festive Huntsman Drawn 1st person blu.png|BLU Festive variant with arrow drawn.
+File:Huntsman First Person Festivized RED.png|RED [[Festivizer|Festivized]] variant.
+File:Huntsman First Person Festivized BLU.png|BLU Festivized variant.
+File:Huntsman Drawn First Person Festivized RED.png|RED Festivized variant with arrow drawn.
+File:Huntsman Drawn First Person Festivized BLU.png|BLU Festivized variant with arrow drawn.
+File:Arrow proj.png|Projectile.
+File:Arrow proj xmas.png|Festive variant projectile.
+File:Festive Huntsman Tag.png|Tag on the arrow of the Festive variant.
+File:Sniper huntsman quiver.png|Arrows that appear in the quiver on the Sniper's back.
+</gallery>
+
+== {{heading|See also}} ==
+* [[Basic Sniper strategy#Huntsman + reskins|Huntsman strategy]]
+* [[Festive weapons]]
+* [[Fortified Compound]]
+
+== {{heading|External links}} ==
+* [https://www.teamfortress.com/sniper_vs_spy/day01_english.htm The Sniper Update - The Huntsman]
+* [https://www.teamfortress.com/post.php?id=2499 TF2 Official Blog - The arrow, the wall and you.]
+
+== {{heading|References}} ==
+<references/>
+
+{{Sniper Vs Spy Update Nav}}
+{{Allweapons Nav}}
+{{Sniper Nav}}

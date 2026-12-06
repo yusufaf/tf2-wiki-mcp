@@ -1,0 +1,392 @@
+{{Item infobox
+| type           = weapon
+| 3d-image-1     = Medigun
+| 3d-image-3     = Medigun Festive
+| 3d-image-5     = Medigun Festivized
+| 3d-image-7     = Medigun Australium
+| 3d-image-8     = Medigun Australium Festivized RED
+| 3d-image-9     = Medigun Australium Festivized BLU
+| 3d-image-10    = Medigun Botkiller Rust
+| 3d-image-12    = Medigun Botkiller Blood
+| 3d-image-14    = Medigun Botkiller Carbonado
+| 3d-image-16    = Medigun Botkiller Diamond
+| 3d-image-18    = Medigun Botkiller Silver Mk.I
+| 3d-image-20    = Medigun Botkiller Gold Mk.I
+| 3d-image-22    = Medigun Botkiller Silver Mk.II
+| 3d-image-24    = Medigun Botkiller Gold Mk.II
+| 3d-image-26    = Medic Backpack
+| 3d-button-1    = colored_pair
+| 3d-button-3    = colored_pair
+| 3d-button-5    = colored_pair
+| 3d-button-7    = australium
+| 3d-button-8    = australium_half
+| 3d-button-9    = australium_half
+| 3d-button-10   = colored_pair
+| 3d-button-12   = colored_pair
+| 3d-button-14   = colored_pair
+| 3d-button-16   = colored_pair
+| 3d-button-18   = colored_pair
+| 3d-button-20   = colored_pair
+| 3d-button-22   = colored_pair
+| 3d-button-24   = colored_pair
+| 3d-button-26   = colored_pair
+| 3d-viewname-1  = Default
+| 3d-viewname-3  = Festive
+| 3d-viewname-5  = Festivized
+| 3d-viewname-7  = Australium
+| 3d-viewname-8  = Australium Festivized<br>(RED)
+| 3d-viewname-9  = Australium Festivized<br>(BLU)
+| 3d-viewname-10 = Rust
+| 3d-viewname-12 = Blood
+| 3d-viewname-14 = Carbonado
+| 3d-viewname-16 = Diamond
+| 3d-viewname-18 = Silver Mk.I<br>
+| 3d-viewname-20 = Gold Mk.I<br>
+| 3d-viewname-22 = Silver Mk.II<br>
+| 3d-viewname-24 = Gold Mk.II<br>
+| 3d-viewname-26 = Backpack
+| team-colors    = yes
+| skin-image-red = RED Medigun.png
+| skin-image-blu = BLU Medigun.png
+| hide-kill-icon = yes
+| used-by        = {{used by|Medic}}
+| slot           = secondary
+| equip-region   = medigun backpack
+| weapon-script  = tf_weapon_medigun
+| availability   = {{avail|stock|crate26-strange|crate35-festive|crate55-strange|case93|case94|case99|case100|mvm-both-types|contract|warpaint}}
+| marketable     = yes
+| numbered       = no
+| ammo-loaded    = {{common string|N/A}}
+| ammo-carried   = {{common string|N/A}}
+| loadout        = yes
+  | quality      = normal
+  | item-kind    = {{item kind|Medi Gun}}
+  | item-level   = 1
+}}
+
+{{Other uses|this=the Medic's stock secondary weapon|for=other Medi Guns|Medi Gun (disambiguation)}}
+
+{{Quotation|'''The Medic'''|With my breakthrough, I could do in seconds what would take other doctors months! I could take men to the peak of health, and beyond! I could make GODS!}}
+
+The '''Medi Gun''' is the default [[Weapons#medicsecondary|secondary weapon]] for the [[Medic]]. It is a modified team-colored [[w:Fire hose|fire hose]] nozzle wrapped in black tape and outfitted with a bottom handle, which is connected to the Medic's backpack by a hose. It fires a glowing team-colored beam into the recipient, who then emits similarly colored cross symbols, similar to a [[Teleporters|Teleporter]] trail. When a disguised [[Spy]] is overhealed, enemies can also see the team-colored crosses.
+
+Instead of damaging enemies, the Medi Gun heals injured allies and temporarily boosts their health, up to a maximum of 150% of base health (see [[overheal]]ing). Its healing rate is variable, from 24 HP per second, for patients who have been damaged in the past 10 seconds, to a maximum of 72 HP per second, for patients who have not been damaged in the past 15 seconds. Newly-spawned teammates also heal at 72 HP per second. When the heal target has not taken damage in the past 10 to 15 seconds, the rate at which the Medi Gun heals increases linearly from 24 to 72 HP per second (for example, a player who has not taken damage in the past 12.5 seconds will heal at a rate of 48 HP per second). Afterburn from {{tooltip|certain sources|Any flamethrower, Huo-Long Heater's ring of fire, Sharpened Volcano Fragment, or lit Huntsman arrows}} reduces healing from the Medi Gun by 50% for the duration of the burn.
+
+When healing, the Medi Gun's [[ÜberCharge]] bar fills at a rate of 2.5% per second. This rate is tripled during [[setup time]], halved when healing targets at or above 142.5% health, and halved for every additional beam (such as from another Medic, a [[Dispenser]] or the [[Payload#Carts|Payload cart]]) healing the target. Healing injured teammates doubles the Medic's current rate of natural health regeneration.
+
+When healing a patient with a faster movement speed than the Medic, the Medic's speed is increased to match the patient, allowing him to keep up with faster teammates. However, the Medi Gun cannot mirror [[explosive jump|blast jumps]] or [[Charging|charges]] like the [[Quick-Fix]]. Any kills for the patient are counted as assists for the Medic, and add to their [[Killstreak Kit|killstreak]] if they are using a killstreak Medi Gun.
+
+When the ÜberCharge meter is full, it is deployed by pressing the alt-fire button {{DK|MOUSE2}}. The Medic and his target are encased in team-colored shells that render them invulnerable to damage (but not knockback) for {{tooltip|9 seconds|8 seconds of full ÜberCharge, 1 extra second of flashing afterwards}}<!-- Says 9 seconds instead of 8 because the flash still renders you invincible -->. Disguised Spies that trick an enemy Medic into ÜberCharging them are also invulnerable. While the ÜberCharge is active, the Medic and his patient are unable to [[Control point (objective)|capture a point]], [[Payload#Cart mechanics|push the cart]], or [[Capture the Flag#Intelligence|carry the intelligence]]. However, they are still able to block the enemy team from capturing the point or pushing their cart. The Medic cannot deploy an ÜberCharge while carrying the intelligence, and any attempt to do so will not affect the ÜberCharge meter.
+
+The Medi Gun's beam stays locked onto its target as long as the wielding Medic keeps the primary fire button {{DK|MOUSE1|link=no}} held down and stays within range. This allows the Medic to turn around and effectively keep an eye out for incoming enemies from behind, and even heal allies from around corners.
+
+In [[Multiplayer options#Advanced multiplayer options|Advanced multiplayer options]], there is an option to have the beam stay locked on without having to hold down the primary fire button, and another option that displays an arrow over the heal target.
+
+== Healing and function times ==
+{{Damage table
+| healing           = yes
+| heal combat       = 24 / s
+| heal noncombat    = 72 / s
+| function times    = yes
+| charge fill speed = 2.5% / s ({{tooltip|1.25% / s|Target at 142.5% health or higher}})
+| max charge time   = 40 s ({{tooltip|80 s|Target at 142.5% health or higher}})
+| effect time       = {{Tooltip|8 s|8 full seconds of ÜberCharge, 1 extra second of flashing afterwards}}<!--Effect duration should be at 8 seconds, as the flash doesn't transfer to other players. -->
+| beamconnect       = 450 ([[Hammer unit]]s)
+| beamdisconnect    = 540 (Hammer units)<ref>game\shared\tf\tf_weapon_medigun.cpp:L468-470</ref>
+}}
+
+{{Weapon Demonstration}}
+
+== Strange variant ==
+{{Strange item info
+ | item-type = {{item kind|Medi Gun}}
+ | rankson = ubers
+ | rankson2 = kill assists
+ | festive = yes
+ | botkiller = yes
+ | australium = yes
+ | can deal damage = no
+ | can deal gib damage = no
+ | can headshot = no
+ | can reflect projectiles = no
+ | can deal posthumous damage = no
+ | can extinguish = no
+ | can heal allies = yes
+ | notes =  This weapon does not increase its [[ÜberCharge]] count unless the ÜberCharge has been used entirely, meaning that if the player dies before the meter reaches 0%, the ÜberCharge does not increment the count. The rank also does not increase if an ÜberCharge is deployed without a heal target.
+}}
+
+== Related achievements ==
+=== {{Achiev type link|general}} ===
+{{Achievement table
+| 1 = {{Show achievement|General|Master of Disguise}}
+| 2 = {{Show achievement|General|Team Doctor}}
+}}
+
+
+=== {{Class link|Scout}} ===
+{{Achievement table
+| 1 = {{Show achievement|Scout|Doctoring the Ball}}
+}}
+
+
+=== {{class link|Soldier}} ===
+{{Achievement table
+| 1 = {{Show achievement|Soldier|S*M*A*S*H}}
+| 2 = {{Show achievement|Soldier|War Crime and Punishment}}
+}}
+
+
+=== {{class link|Pyro}} ===
+{{Achievement table
+| 1 = {{Show achievement|Pyro|Pyrotechnics}}
+| 2 = {{Show achievement|Pyro|Next of Kindling}}
+}}
+
+
+=== {{class link|Demoman}} ===
+{{Achievement table
+| 1 = {{Show achievement|Demoman|Tam O'Shatter}}
+}}
+
+
+=== {{Class link|Heavy}} ===
+{{Achievement table
+| 1 = {{Show achievement|Heavy|Class Struggle}}
+      {{Show achievement|Heavy|Division of Labor}}
+      {{Show achievement|Heavy|Party Loyalty}}
+| 2 = {{Show achievement|Heavy|Red Oktoberfest}}
+      {{Show achievement|Heavy|Soviet Block}}
+      {{Show achievement|Heavy|Supreme Soviet}}
+}}
+
+
+=== {{Class link|Engineer}} ===
+{{Achievement table
+| 1 = {{Show achievement|Engineer|Doc, Stock and Barrel}}
+}}
+
+
+=== {{Class link|Medic}} ===
+{{Medigun related achievements}}
+
+
+=== {{Class link|Spy}} ===
+{{Achievement table
+| 1 = {{Show achievement|Spy|FYI I am a Spy}}
+| 2 = {{Show achievement|Spy|Insurance Fraud}}
+}}
+
+== Update history ==
+{{Update history|
+'''{{Patch name|10|25|2007}}'''
+* Fixed a rare crash caused by a Medi Gun losing its owner.
+
+'''{{Patch name|10|31|2007}}'''
+* The Medi Gun no longer continues to heal enemy Spies who have lost their disguise.
+
+'''{{Patch name|12|20|2007}}'''
+* The Medic's Medi Gun now charges at an increased rate during Setup time, to remove the need for self-damage grinding.
+* Fixed exploit where this weapon's ÜberCharge wouldn't drain if you switched weapons.
+* Fixed a rare crash that can happen when a player being healed leaves the server suddenly.
+
+'''{{Patch name|1|14|2008}}'''
+* Added option for the Medi Gun's beam to the Multiplayer->Advanced dialog. If on, the Medi Gun beam will stay attached to the current target without the need to hold down the fire button.
+
+'''{{Patch name|1|15|2008}}'''
+* Fixed the Medi Gun's effect not being removed if the Medic changed class while healing.
+
+'''{{Patch name|2|28|2008}}'''
+* Fixed potential client crash for players being healed by a Medic or [[Dispenser]].
+
+'''{{Patch name|3|1|2008|xbox}}'''
+* Medics no longer heal enemy Spies when they're not [[disguise]]d.
+
+'''{{Patch name|4|1|2008}}'''
+* Changed Medi Gun ÜberCharge meter to drain faster for each target that still has ÜberCharge beyond your current target. This means there is a penalty for having multiple people being Übercharged at one time.
+
+'''{{Patch name|4|2|2008|xbox}}'''
+* Medic heal rate returned to normal.
+
+'''{{Patch name|5|5|2008}}'''
+* Fixed unlimited ÜberCharge exploit.
+
+'''{{Patch name|5|7|2008}}'''
+* Fixed another unlimited ÜberCharge exploit.
+
+'''{{Patch name|5|9|2008}}'''
+* Fixed toggle-fire option for the Medi Gun preventing players from earning the Second Opinion achievement.
+
+'''{{Patch name|5|21|2008}}'''
+* Fixed rapid weapon switching allowing Medics to prevent deployed ÜberCharges from draining.
+
+'''{{Patch name|7|8|2008}}'''
+* Fixed broken Medi Gun [[Taunts|taunt]].
+
+'''{{Patch name|1|28|2009}}'''
+* Added percentage to ÜberCharge [[Heads-up display|HUD]] panel for the Medic.
+
+'''{{Patch name|11|19|2010}}'''
+* Fixed the Medi Gun's charge percent for other players being steppy.
+
+'''{{Patch name|4|14|2011}}''' ([[Hatless Update]])
+* {{Undocumented}} A dropped Medi Gun, after death, no longer has the hose attachment.
+* {{Undocumented}} Added hose [[bodygroup]] to the Medi Gun.
+
+'''{{Patch name|8|3|2011}}'''
+* Fixed a case where [[health]] [[overheal]] wasn't being applied when multiple healers were involved.
+
+'''{{Patch name|8|18|2011}}'''
+* {{Undocumented}} Added [[Strange]] Quality.
+
+'''{{Patch name|12|15|2011}}''' ([[Australian Christmas 2011]])
+* Added [[Festive weapons|Festive]] variant.
+
+'''{{patch name|12|19|2011}}'''
+* Festive Medi Guns can now be [[Gift Wrap|gifted]].
+
+'''{{Patch name|3|22|2012}}'''
+* {{Undocumented}} Changed equip region to "Medigun Backpack".
+
+'''{{Patch name|8|10|2012}}'''
+* Fixed a Medi Gun exploit that could leave players indefinitely invulnerable
+**This was fixed by making the Medic unable to heal people with his secondary weapon while taunting or using the [[Meet the Medic (taunt)|Meet the Medic]], [[Director's Vision]], [[Schadenfreude]], or [[High Five!]].
+
+'''{{Patch name|8|15|2012}}''' ({{update link|Mann vs. Machine (update)}})
+* {{Undocumented}} Added Silver and Gold [[Botkiller weapons|Botkiller]] variants.
+
+'''{{Patch name|9|21|2012}}'''
+* Fixed the Medi Gun overheal duration attribute causing the overheal effect to decay faster, rather than slower in [[Mann vs. Machine]].
+
+'''{{Patch name|10|9|2012}}'''
+* Added Rust, Blood, Carbonado, and Diamond Botkiller variants.
+
+'''{{Patch name|12|20|2012}}''' ([[Mecha Update]])
+* Added Silver and Gold Botkiller Mk. II variants.
+
+'''{{Patch name|12|21|2012}}'''
+* Fixed a client crash in the Medi Gun charge meter when using a custom HUD.
+
+'''{{Patch name|2|14|2013}}'''
+* Fixed the Botkiller Medi Gun using the wrong RED team arms skin while on the BLU team.
+
+'''{{Patch name|2|15|2013}}'''
+* Fixed not seeing Medi Gun particle beams while healing players in DirectX 8.
+
+'''{{Patch name|11|21|2013}}''' ([[Two Cities Update]])
+* {{Undocumented}} Added [[Australium weapons|Australium]] variant.
+
+'''{{Patch name|2|7|2014}}'''
+* Fixed third-person Medi Gun beams appearing jittery.
+
+'''{{Patch name|6|18|2014}}''' ([[Love & War Update]])
+* Converted the Medi Gun models to use the <code>c_models</code> system.
+
+'''{{Patch name|12|17|2015}}''' ([[Tough Break Update]])
+* During setup time, ÜberCharge build rate is now increased by 3x.
+
+'''{{Patch name|12|22|2015}}'''
+* Fixed the Medi Gun sometimes using the incorrect ÜberCharge rate on maps with multiple stages.
+
+'''{{Patch name|7|7|2016}}''' ([[Meet Your Match Update]])
+* All Mediguns allow the Medic to match the speed of their heal target
+** Previously only available on The Quick-Fix
+* A dropped Mediguns's stored ÜberCharge begins to decay over time after coming to rest
+* All Flamethrowers:
+** Direct damage reduces Medi Gun healing and resist shield effects by 25%
+
+'''{{Patch name|9|12|2016}}'''
+* Fixed Medics getting the Demoman's charging speed when using Mediguns other than the Quick-Fix.
+
+'''{{Patch name|10|27|2017}}'''
+* Fixed a bug related to the Medi Gun and changing class/loadout while being healed.
+
+'''{{Patch name|12|13|2017}}'''
+* Fixed a bug with the Medi Gun not staying attached to players.
+
+'''{{Patch name|07|25|2019}}''' ([[Summer 2019 Pack]])
+* Fixed {{botignore|Medi-gun}}{{sic}}/[[Wrench]] items not dropping for the [[Mann Up|Mann vs. Machine rewards]].
+
+'''{{Patch name|8|21|2020}}''' ([[Summer 2020 Pack]])
+* Fixed Australium {{botignore|Medigun}}{{sic}}/Wrench items not dropping for the Mann vs. Machine rewards.
+
+'''{{Patch name|7|7|2022}}'''
+* Fixed Medi Gun charges expiring too early if a server forces {{code|add_uber_time}}
+
+'''{{Patch name|12|9|2025|major=Smissmas 2025}}'''
+* Fixed broken [[Viewmodel|view model]] after switching from the Medi Gun while healing someone (community fix from Vlad)
+
+'''{{Patch name|3|6|2026}}'''
+* Improved Medi Gun heal target selection to prioritize teammate directly under crosshair when teammates are close together (community fix from wget)
+* Improved targetid selection to replicate Medi Gun heal target selection (community fix from wget)
+}}
+
+== Unused content ==
+* An unused alternative backpack icon exists in the game files, under the {{code|backpack/weapons/w_models}} path. The used variant is located at {{code|backpack/weapons/c_models}}.
+
+== Bugs ==
+* Taking environmental damage can sometimes cause the player to lose the team-colored overlay when under the effects of the ÜberCharge.
+* Healing a player with any Medi Gun may sometimes result in the heal target getting 1 to 2 HP over the max overheal for that target.
+* The beam from the Medi Gun and its variants can sometimes visually glitch client-side, making the beam trail off into the distance or even disappear while healing a target.
+* Healing a teammate with the Medi Gun and immediately changing classes (on spawn rooms), will cause that class' first-person view animations to break, then return to the correct animation shortly after but with the weapon invisible, until the player switches the active weapon.
+** It can also be done with the Medic if a loadout preset is changed instead of a new class.
+** If this is done by changing to an Engineer that has the [[Gunslinger]] equipped, his arm won't appear robotic, even after respawning.
+*** These conditions only work if the "Automatically respawn after loadout changes in respawn zones" option is enabled on the game's [[Multiplayer options#Advanced multiplayer options|Advanced Options]] menu.
+* When a healing target equips an item that grants them a speed buff, the Medic does not speed up unless the beam is reapplied. <ref>[https://youtu.be/S1g5zml5TCs Video] showcasing the speed matching bug</ref>
+
+== Trivia ==
+* If the Medic heals an enemy [[Spy]] that kills a teammate, the Medic is awarded a [[kill assist]]. The Medic is also credited for an assist if he heals a Spy that successfully saps a [[Buildings|building]].
+** This also makes it possible for a friendly Medic to [[Domination|dominate]] a teammate if the Medic gets credited with enough of the Spy's kills on a single teammate.
+** It also makes it possible for the Medic to assist in his own death.
+
+== Gallery ==
+{{Tabs
+| noalign = 1
+| width = 90%
+| title = {{common string|Gallery}}
+| orientation = horizontal
+| icon1 = First-person views
+| icon2 = Other
+| content1 = <nowiki></nowiki>
+<gallery>
+File:Medi Gun 1st person red.png|[[RED]] first-person view.
+File:Medi Gun 1st person blu.png|[[BLU]] first-person view.
+File:Festive Medi Gun 1st person red.png|RED [[Festive weapons|Festive]] variant.
+File:Festive Medi Gun 1st person blu.png|BLU Festive variant.
+File:Botkiller Medi Gun 1st person red.png|RED [[Botkiller weapons|Botkiller]] variant.
+File:Botkiller Medi Gun 1st person blu.png|BLU Botkiller variant.
+File:Australium medigun red.png|RED [[Australium weapons|Australium]] variant.
+File:Australium medigun blu.png|BLU Australium variant.
+File:Medi Gun First Person Festivized Variant RED.png|RED [[Festivizer|Festivized]] variant.
+File:Medi Gun First Person Festivized Variant BLU.png|BLU Festivized variant.
+File:Medi Gun First Person Australium Festivized Variant RED.png|RED Australium Festivized variant.
+File:Medi Gun First Person Australium Festivized Variant BLU.png|BLU Australium Festivized variant.
+</gallery>
+| content2 = <nowiki></nowiki>
+<gallery>
+File:BLU Medigun.png|BLU team variant of the weapon.
+File:ÜberCharge Regular.png|The Medi Gun's healing beam granting the Heavy an ÜberCharge.
+File:Medic weapons concept.jpg| Medic weapon concepts.
+File:Medipack concept.png|Concept art of the Medipack.
+File:Standard icon RED Medi Gun.png|RED "bucket" icon from the TF2 DIY kit.
+File:Standard icon BLU Medi Gun.png|BLU "bucket" icon from the TF2 DIY kit.
+File:Unused Backpack Medi Gun w_model.png|Unused Medi Gun backpack icon.
+</gallery>
+}}
+
+== See also ==
+* [[Basic Medic strategy#Medi Gun + reskins|Medi Gun strategy]]
+* [[Festive weapons]]
+* [[Botkiller weapons]]
+* [[Australium weapons]]
+
+== External links ==
+* [https://www.teamfortress.com/post.php?id=1656 TF2 Official Blog - The Medigun Healing Ramp]
+
+== References ==
+<references/>
+
+{{Standard Weapons Nav}}
+{{Allweapons Nav}}
+{{Medic Nav}}
+
+[[Category:Weapons using the CommunityWeapon material proxy]]

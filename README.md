@@ -27,7 +27,7 @@ Gives an LLM live, accurate access to TF2 wiki content so it stops guessing at w
 | `get_page_summary(title)` | Lead-section plaintext |
 | `get_page_sections(title)` | Section TOC for selective fetching |
 | `get_recent_changes(limit, namespace)` | Recently edited pages |
-| `get_weapon_stats(weapon_name)` | Parsed weapon infobox → structured stats |
+| `get_weapon_stats(weapon_name)` | Damage, timings, attributes and infobox data as structured stats |
 | `list_class_loadout(class_name)` | All weapons in a class's wiki category |
 | `get_cosmetic(name)` | Cosmetic item infobox params |
 | `list_event_items(event_name)` | Items added in an update/event |

@@ -57,3 +57,35 @@ async def test_api_warnings_are_logged(caplog: pytest.LogCaptureFixture):
         with caplog.at_level(logging.WARNING, logger="tf2_wiki_mcp.client"):
             await client.query(action="query", prop="extracts", titles="Scout")
     assert "Unrecognized value" in caplog.text
+
+
+async def test_expand_templates_batches_into_one_call_and_splits_in_order():
+    def handler(request: httpx.Request) -> httpx.Response:
+        text = request.url.params["text"]
+        expanded = text.replace("{{a}}", "+25% damage bonus").replace("{{b}}", "-70% radius")
+        return httpx.Response(200, json={"expandtemplates": {"wikitext": expanded}})
+
+    seen: list[httpx.Request] = []
+
+    def recording(request: httpx.Request) -> httpx.Response:
+        seen.append(request)
+        return handler(request)
+
+    async with WikiClient(transport=httpx.MockTransport(recording)) as client:
+        parts = await client.expand_templates(["{{a}}", "{{b}}"], title="Direct Hit")
+    assert parts == ["+25% damage bonus", "-70% radius"]
+    assert len(seen) == 1
+    assert seen[0].url.params["title"] == "Direct Hit"
+
+
+async def test_expand_templates_raises_when_parts_cannot_be_split_back():
+    async with _client({"expandtemplates": {"wikitext": "separator got eaten"}}) as client:
+        with pytest.raises(WikiError):
+            await client.expand_templates(["{{a}}", "{{b}}"])
+
+
+async def test_expand_templates_skips_the_call_for_no_snippets():
+    seen: list[httpx.Request] = []
+    async with _client({}, seen) as client:
+        assert await client.expand_templates([]) == []
+    assert seen == []

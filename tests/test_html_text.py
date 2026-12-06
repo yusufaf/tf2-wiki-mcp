@@ -21,9 +21,32 @@ def test_rendered_weapon_page_drops_sidebar_navboxes_and_3d_viewer():
     text = html_to_text(html)
     assert "viewer-3d" not in text and "3D.jpg" not in text
     assert "Nameable" not in text  # infobox sidebar
-    assert "Primary PDA" not in text  # collapsed Weapons table
-    assert "Stickybomb Launcher" not in text  # navbox
+    assert "Botkiller weapons Australium weapons" not in text  # navbox
     assert "“" not in text
+
+
+def test_headings_are_marked_by_level():
+    html = (FIXTURES / "scattergun_rendered.html").read_text(encoding="utf-8")
+    assert "\n## Damage and function times\n" in html_to_text(html)
+    assert html_to_text("<h3>Sub</h3><p>x</p>") == "### Sub\n\nx"
+
+
+def test_collapsed_tables_and_galleries_are_kept():
+    html = (
+        '<table class="wikitable collapsible collapsed"><tr><td>Sun-on-a-Stick</td></tr></table>'
+        '<ul class="gallery"><li>Macaw Masked</li></ul>'
+    )
+    text = html_to_text(html)
+    assert "Sun-on-a-Stick" in text and "Macaw Masked" in text
+
+
+def test_nested_lists_indent_without_blank_lines():
+    html = "<ul><li>a<ul><li>a1</li><li>a2</li></ul></li><li>b</li></ul><p>x</p>"
+    assert html_to_text(html) == "- a\n  - a1\n  - a2\n- b\n\nx"
+
+
+def test_lone_quote_in_prose_is_kept():
+    assert html_to_text("<p>“</p>") == "“"
 
 
 def test_skip_survives_stray_end_tags_of_other_elements():

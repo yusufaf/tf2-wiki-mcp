@@ -35,52 +35,38 @@ def register(mcp: FastMCP, client: WikiClient) -> None:
         title: str,
         format: Literal["wikitext", "plain", "html"] = "plain",
     ) -> dict[str, Any]:
-        """Fetch a single TF2 Wiki page. `format` picks raw wikitext, plaintext extract, or rendered HTML."""
-        if format == "wikitext":
-            data = await client.query(action="parse", page=title, prop="wikitext")
-            parse = data.get("parse", {})
-            return {"title": parse.get("title"), "wikitext": parse.get("wikitext")}
-        if format == "html":
-            data = await client.query(action="parse", page=title, prop="text")
-            parse = data.get("parse", {})
-            return {"title": parse.get("title"), "html": parse.get("text")}
-        data = await client.query(
-            action="query",
-            prop="extracts",
-            titles=title,
-            explaintext=1,
-            redirects=1,
-        )
-        pages = data.get("query", {}).get("pages", [])
-        if not pages:
-            return {"title": title, "text": None}
-        page = pages[0]
-        return {"title": page.get("title"), "text": page.get("extract")}
+        """Fetch a single TF2 Wiki page. `format` picks plain text, raw wikitext, or rendered HTML.
+
+        Redirects are followed; `found` is false if the page doesn't exist.
+        """
+        if format == "plain":
+            page = await client.page_text(title)
+            if page is None:
+                return {"title": title, "text": None, "found": False}
+            return {**page, "found": True}
+        prop = "wikitext" if format == "wikitext" else "text"
+        parse = await client.parse(title, prop=prop)
+        if parse is None:
+            return {"title": title, format: None, "found": False}
+        return {"title": parse.get("title", title), format: parse.get(prop), "found": True}
 
     @mcp.tool
     async def get_page_summary(title: str) -> dict[str, Any]:
         """Lead-section plaintext summary of a page. Fast context anchor."""
-        data = await client.query(
-            action="query",
-            prop="extracts",
-            titles=title,
-            exintro=1,
-            explaintext=1,
-            redirects=1,
-        )
-        pages = data.get("query", {}).get("pages", [])
-        if not pages:
-            return {"title": title, "summary": None}
-        page = pages[0]
-        return {"title": page.get("title"), "summary": page.get("extract")}
+        page = await client.page_text(title, lead_only=True)
+        if page is None:
+            return {"title": title, "summary": None, "found": False}
+        return {"title": page["title"], "summary": page["text"], "found": True}
 
     @mcp.tool
     async def get_page_sections(title: str) -> dict[str, Any]:
         """Section table-of-contents for a page; use before get_page to fetch selectively."""
-        data = await client.query(action="parse", page=title, prop="sections")
-        parse = data.get("parse", {})
+        parse = await client.parse(title, prop="sections")
+        if parse is None:
+            return {"title": title, "sections": [], "found": False}
         return {
-            "title": parse.get("title"),
+            "title": parse.get("title", title),
+            "found": True,
             "sections": [
                 {
                     "index": s.get("index"),

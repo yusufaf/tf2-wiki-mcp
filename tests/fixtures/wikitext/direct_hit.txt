@@ -1,0 +1,224 @@
+{{Item infobox
+| type             = weapon
+| image            = Directhittransparent.png
+| 3d-image-1       = Direct Hit
+| 3d-image-2       = Rocket
+| 3d-image-3       = Direct Hit Festivized
+| 3d-button-1      = default_half
+| 3d-button-2      = default_half
+| 3d-button-3      = colored_pair
+| 3d-viewname-1    = Default
+| 3d-viewname-2    = Projectile
+| 3d-viewname-3    = Festivized
+| used-by          = [[Soldier]]
+| slot             = primary
+| weapon-script    = tf_weapon_rocketlauncher_directhit
+| released         = {{Patch name|12|17|2009}}
+| released-major   = WAR! Update
+| availability     = {{avail|unlock|drop|craft|purchase|crate7|crate20-strange|crate41-strange|collectors}}
+| marketable       = yes
+| numbered         = no
+| ammo-loaded      = 4
+| ammo-carried     = 20
+| reload           = Single
+| loadout          = yes
+  | item-kind      = {{item kind|Rocket Launcher}}
+  | item-level     = 1
+  | att-1-positive = {{attribute|DamageDone_Positive|25}}
+  | att-2-positive = {{attribute|ProjectileSpeed_Increased|80}}
+  | att-3-positive = {{attribute|MiniCritAirborneEnemies}}
+  | att-4-negative = {{attribute|BlastRadius_Decreased|-70}}
+}}
+
+{{Quotation|'''Direct Hit''' publicity blurb|A high precision version of the standard-issue rocket launcher, the Direct Hit has been engineered from the ground up for Soldiers who have mastered the art of shooting at their targets instead of vaguely near them.}}
+
+The '''Direct Hit''' is an unlockable [[Weapons#soldierprimary|primary weapon]] for the {{cl|Soldier}}. It is a high-tech {{botignore|rocket launcher}} with a slim barrel and small exhaust port, outfitted with a cosmetic scope imprinted with the [[Mann Co.]] logo on the left side.
+
+Compared to rockets from the default [[Rocket Launcher]], the Direct Hit's [[projectiles]] travel 80% faster, at a rate of 1980 [[Hammer unit]]s per second (135 km/h or 84 mph), and inflict 25% more damage to their target. For precision marksmen, the Direct Hit also scores [[Critical hits#Mini-crits|Mini-Crits]] on airborne targets propelled into the air by explosions or [[Pyro]]s using a charge from the [[Thermal Thruster]], adding additional damage and negating [[Damage#Distance modifier|damage falloff]].
+
+The splash radius of the Direct Hit's shots is reduced to 30%, forcing players to score "direct hits" on enemies in order to damage them. The radius of the splash zone is roughly 44 [[Hammer unit]]s, the width of an operational [[Teleporters|Teleporter]]. This tightened splash radius and increased damage only apply to enemies; the explosion acts like a default rocket to the Soldier who fired it, sharing the same radius and damage when calculating self-damage, allowing the user to [[rocket jump]] as normal.
+
+The Direct Hit is automatically given to any player who obtains 11 [[Soldier achievements]].
+
+== {{heading|Damage and function times}} ==
+{{Damage table
+| type              = [[Projectiles|Projectile]]
+| damagetype        = {{common string|Explosive}}
+| rangetype         = {{common string|Ranged}}
+
+| damage            = yes
+|  base             = 112
+|  ramp up %        = 125
+|  ramp up          = 140
+|  fall off         = 59
+|  minicrit         = 152-189
+|  crit             = 338
+|  splash damage    = yes
+|  splash min %     = 50
+|  splash radius    = {{tooltip|83.82 cm|2.75 ft, 44 HU}}
+|  splash reduction = 1% / {{tooltip|0.86|Hammer units}}
+|  selfdamage       = 27-89
+|  selfdamage jump  = 27-46
+
+| function times    = yes
+|  attack interval  = 0.8 s
+|  reload first     = 0.92 s
+|  reload more      = 0.8 s
+}}
+
+{{Weapon Demonstration}}
+
+== {{heading|Crafting}} ==
+{{See also|Crafting}}
+
+=== {{heading|Blueprint}} ===
+{{Blueprint | autoresult = Soldier primary}}
+
+=== {{heading|As a crafting ingredient}} ===
+{{Blueprint
+| ingredient-1 = Direct Hit
+| ingredient-2 = Reclaimed Metal
+| result = Black Box
+}}
+{{Blueprint
+| ingredient-1 = Reclaimed Metal
+| ingredient-2 = Direct Hit
+| ingredient-2-amount = 3
+| result = Beggar's Bazooka
+}}
+
+== {{heading|Strange variant}} ==
+{{Strange item info
+ | item-type = {{item kind|Rocket Launcher}}
+ | rankson = kills
+  | att-1-positive = {{attribute|DamageDone_Positive|25}}
+  | att-2-positive = {{attribute|ProjectileSpeed_Increased|80}}
+  | att-3-positive = {{attribute|MiniCritAirborneEnemies}}
+  | att-4-negative = {{attribute|BlastRadius_Decreased|-70}}
+ | can deal gib damage = yes
+ | can deal posthumous damage = yes
+ | can be equipped by soldier or demo = yes
+ | can deal long range damage = yes
+ | notes =
+}}
+
+== {{heading|Related achievements}} ==
+=== {{Class link|Soldier}} ===
+{{Achievement table
+| 1 = {{Show achievement|Soldier|Backdraft Dodger}}
+      {{Show achievement|Soldier|Crockets Are Such B.S.}}
+      {{Show achievement|Soldier|Death from Above}}
+      {{Show achievement|Soldier|Death From Below}}
+| 2 = {{Show achievement|Soldier|For Whom the Shell Trolls}}
+      {{Show achievement|Soldier|Mutually Assured Destruction}}
+      {{Show achievement|Soldier|Tri-Splatteral Damage}}
+      {{Show achievement|Soldier|Where Eagles Dare}}
+}}
+
+
+=== {{Class link|Pyro}} ===
+{{Achievement table
+| 1 = {{Show achievement|Pyro|Hotshot}}
+| 2 = {{Show achievement|Pyro|Pilot Light}}
+}}
+
+
+=== {{Class link|Heavy}} ===
+{{Achievement table
+| {{Show achievement|heavy|Crock Block}}
+}}
+
+
+=== {{Class link|Sniper}} ===
+{{Achievement table
+| 1 = {{Show achievement|Sniper|Eagle Eye}}
+| 2 = {{Show achievement|Sniper|Jumper Stumper}}
+}}
+
+
+=== {{Achiev type link|snakewater}} ===
+{{Achievement table
+| 1 = {{Show achievement|Snakewater|Mutually Air-Sured-Destruction}}
+}}
+
+== {{heading|Update history}} ==
+{{Update history|
+'''{{Patch name|12|17|2009|major=WAR! Update}}'''
+* The Direct Hit was added to the game.
+
+'''{{Patch name|12|18|2009}}'''
+* The Direct Hit's short-range damage curve is tweaked to match that of the standard Rocket Launcher.
+
+'''{{Patch name|12|22|2009}}'''
+* The Direct Hit no longer scores Mini-Crits against enemies submerged in [[water]].
+
+'''{{Patch name|1|13|2010}}'''
+* Changed the Direct Hit to only Mini-Crit enemies that have been launched into the air by an [[explosion]].
+
+'''{{Patch name|9|30|2010|major=Mann-Conomy Update}}'''
+* {{Undocumented}} The Direct Hit was added in the [[crafting]] blueprint for the [[Black Box]].
+
+'''{{Patch name|1|7|2011}}'''
+* The Direct Hit's kill icon was updated.
+
+'''{{Patch name|1|19|2011}}'''
+* Updated model with optimizations and [[Level of detail|LODs]].
+
+'''{{Patch name|6|23|2011|major=Über Update}}'''
+* {{Undocumented}} The Direct Hit's description was updated.
+* {{Undocumented}} Added [[Strange]] quality.
+
+'''{{Patch name|7|22|2011}}'''
+* {{Undocumented}} The damage bonus attribute was changed from "+25% damage done" to "+25% damage bonus".
+
+'''{{Patch name|11|12|2013}}'''
+* {{Undocumented}} Added [[Collector's]] quality.
+
+'''{{Patch name|6|18|2014|major=Love & War Update}}'''
+* {{Undocumented}} Fixed the reload of Soldier primary weapons to show rockets in first person.
+
+'''{{Patch name|12|17|2015|major=Tough Break Update}}'''
+* Changed attribute "Mini-Crits targets launched airborne by explosions" to "Mini-Crits targets launched airborne by explosions, grapple hooks or enemy attacks".
+
+'''{{Patch name|10|20|2017|num=1|major=Jungle Inferno Update}}'''
+* {{Undocumented}} Changed attributes:
+** Attacks on targets flying via the Thermal Thruster Mini-Crit.
+
+'''{{Patch name|1|5|2023}}'''
+* Fixed entities being considered static props after long server times
+** Fixed rockets occasionally being solid
+
+'''{{Patch name|12|9|2025|major=Smissmas 2025}}'''
+* Added [[Festivizer|Festivized]] variant.
+}}
+
+== {{heading|Bugs}} ==
+*  The attribute '''{{attribute|MiniCritAirborneEnemies}}''' is incorrect, as targets launched with the [[Grappling Hook]] no longer take Mini-Crit damage as of the {{patch name|10|1|2020}}.
+
+== {{heading|Trivia}} ==
+* The Direct Hit was ''definitely'' not involved in the tragic explosion of American monkeynaut [[Poopy Joe]]'s capsule. Mann Co.'s subsequent desire to give away the weapon was for completely unrelated and innocent reasons.<ref>[https://www.teamfortress.com/war/saxtonhale/05.htm {{update name|WAR! Update}} comic]</ref>
+* The Direct Hit was first teased on Day 4 of the {{update name|WAR! Update}} in two different locations. Its muzzle is visible behind Saxton Hale on Page 10 of the comic, though its proportions are slightly distorted, and it is visible on the Engineer's chalkboard in the newspaper. It can also be seen on page 21 of the [[WAR! Comic|{{update name|WAR! Update}} comic]] in the [[Administrator]]'s lap.
+
+== {{heading|Gallery}} ==
+<gallery>
+File:Direct Hit 1st person.png|First-person view.
+File:Direct Hit First Person Festivized RED.png|[[RED]] [[Festivizer|Festivized]] variant.
+File:Direct Hit First Person Festivized BLU.png|[[BLU]] Festivized variant.
+File:Rocket.png|Projectile.
+File:Direct Hit.PNG|The Administrator holding the Direct Hit in the {{update name|WAR! Update}} comic.
+</gallery>
+
+== {{heading|See also}} ==
+* [[Basic Soldier strategy#Direct Hit|Direct Hit strategy]]
+
+== {{heading|External links}} ==
+* [https://www.teamfortress.com/soldierupdate/index.htm#item_1 The Soldier Update - Direct Hit]
+
+== {{heading|References}} ==
+<references/>
+
+{{War Update Nav}}
+{{Allweapons Nav}}
+{{Soldier Nav}}
+
+[[Category:Weapons using the CommunityWeapon material proxy]]

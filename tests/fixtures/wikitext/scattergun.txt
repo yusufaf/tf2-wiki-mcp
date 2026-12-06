@@ -1,0 +1,198 @@
+{{Other uses|this=the Scout's primary weapon|for=other scatterguns|Scattergun (disambiguation)}}
+{{Item infobox
+| type           = weapon
+| image          = Wiki scattergun.png
+| 3d-image-1     = Scattergun
+| 3d-image-2     = Scattergun Festive
+| 3d-image-4     = Scattergun Festivized
+| 3d-image-6     = Scattergun Australium
+| 3d-image-7     = Scattergun Australium Festivized RED
+| 3d-image-8     = Scattergun Australium Festivized BLU
+| 3d-image-9     = Scattergun Botkiller Rust
+| 3d-image-11    = Scattergun Botkiller Blood
+| 3d-image-13    = Scattergun Botkiller Carbonado
+| 3d-image-14    = Scattergun Botkiller Diamond
+| 3d-image-15    = Scattergun Botkiller Silver Mk.I
+| 3d-image-17    = Scattergun Botkiller Gold Mk.I
+| 3d-image-19    = Scattergun Botkiller Silver Mk.II
+| 3d-image-21    = Scattergun Botkiller Gold Mk.II
+| 3d-button-1    = default
+| 3d-button-2    = colored_pair
+| 3d-button-4    = colored_pair
+| 3d-button-6    = australium
+| 3d-button-7    = australium_half
+| 3d-button-8    = australium_half
+| 3d-button-9    = colored_pair
+| 3d-button-11   = colored_pair
+| 3d-button-13   = default_half
+| 3d-button-14   = default_half
+| 3d-button-15   = colored_pair
+| 3d-button-17   = colored_pair
+| 3d-button-19   = colored_pair
+| 3d-button-21   = colored_pair
+| 3d-viewname-1  = Default
+| 3d-viewname-2  = Festive
+| 3d-viewname-4  = Festivized
+| 3d-viewname-6  = Australium
+| 3d-viewname-7  = Australium Festivized<br>(RED)
+| 3d-viewname-8  = Australium Festivized<br>(BLU)
+| 3d-viewname-9  = Rust
+| 3d-viewname-11 = Blood
+| 3d-viewname-13 = Carbonado
+| 3d-viewname-14 = Diamond
+| 3d-viewname-15 = Silver Mk.I<br>
+| 3d-viewname-17 = Gold Mk.I<br>
+| 3d-viewname-19 = Silver Mk.II<br>
+| 3d-viewname-21 = Gold Mk.II<br>
+| used-by        = {{used by|Scout}}
+| slot           = primary
+| availability   = {{avail|stock|crate23-strange|crate35-festive|crate49-strange|case93|case94|case99|case100|mvm-both-types|contract|warpaint}}
+| marketable     = yes
+| numbered       = no
+| medieval       = no
+| ammo-loaded    = 6
+| ammo-carried   = 32
+| reload         = Single
+| loadout        = yes
+  | quality      = normal
+  | item-kind    = {{item kind|Scattergun}}
+  | item-level   = 1
+}}
+
+{{Quotation|'''The Scout'''|Yeah, come get some, ya frickin' wuss!|sound=Scout taunts06.wav}}
+
+The '''Scattergun''' is the default [[Weapons#scoutprimary|primary weapon]] for the [[Scout]]. It is a short, [[w:Double-barreled shotgun|double-barreled]], lever-action {{botignore|shotgun}} with a wooden handle and foregrip.
+
+The Scattergun is extremely similar to the [[Shotgun]] available to other classes, possessing the same base damage per pellet, number of pellets fired per shot, and [[ammo]] capacity. However, the Scattergun has increased [[Damage#Distance modifier|damage ramp-up]] at distances of under 512 [[Hammer unit]]s, allowing it to deal more damage than the Shotgun at close range.
+
+The Scattergun's shells always fire at least one pellet straight down the [[Heads-up display|crosshair]], while the other bullets are spread out. Random bullet spread, enabled in [[Casual Mode]], causes the bullets to spread out in a random pattern. When random bullet spread is disabled, the pellets instead disperse in a fixed three-by-three grid pattern, with two pellets overlapping in the center of the grid.
+
+== Damage and function times ==
+{{Damage table
+| type             = [[Hitscan]]
+| damagetype       = Bullet
+| rangetype        = Ranged
+
+| damage           = yes
+|  ramp up         = {{tooltip|10.5|Point blank}} / pellet
+|  base            = 6 / pellet
+|  fall off        = {{tooltip|3.168|Long range}} / pellet
+|  pellet count    = 10
+|  pellet spread   = 30
+|  ramp up %       = 175
+|  point blank     = 11-105
+|  medium range    = 6-60
+|  long range      = 3-32
+|  crit            = 18 / pellet
+|  minicrit        = {{tooltip|8.1|Long range}} - {{tooltip|14.1|Point blank}} / pellet
+
+| function times   = yes
+|  attack interval = 0.625 s
+|  reload first    = 0.7 s
+|  reload more     = 0.5 s
+}}
+
+{{Weapon Demonstration}}
+{{clr}}
+== Strange variant ==
+{{Strange item info
+ | item-type = {{item kind|Scattergun}}
+ | rankson = kills
+ | rankson2 = 
+ | festive = yes
+ | botkiller = yes
+ | australium = yes
+ | can deal damage =
+ | can deal gib damage = no
+ | can headshot = no
+ | can reflect projectiles = no
+ | can deal posthumous damage = no
+ | can extinguish = no
+ | can deal long range damage = yes
+ | notes =
+}}
+
+== Update history ==
+{{update history|
+'''{{Patch name|12|11|2008}}'''
+* The Scattergun can now break apart the [[Demoman]]'s [[Stickybomb Launcher|stickybombs]].
+
+'''{{Patch name|7|8|2010|major=Engineer Update}}'''
+* {{Undocumented}} Updated the [[kill icon]].
+
+'''{{Patch name|1|7|2011}}'''
+* The Scattergun's kill icon was updated.
+
+'''{{Item schema|7|12|2011}}'''
+* Added [[Strange]] Quality.
+
+'''{{Patch name|12|15|2011|major=Australian Christmas 2011}}'''
+* Added [[Festive weapons|Festive]] variant.
+
+'''{{Patch name|12|16|2011}}'''
+* Fixed colors on Christmas lights for the [[BLU]] team Scout Festive Scatterguns.
+
+'''{{Patch name|12|19|2011}}'''
+* Festive Scatterguns can now be [[Gift Wrap|gifted]].
+
+'''{{Patch name|7|5|2012}}'''
+* Added more detail to the reloads for the Scattergun, the [[Baby Face's Blaster]], the [[SMG]], and the [[Cleaner's Carbine]].
+
+'''{{Patch name|8|15|2012|major=Mann vs. Machine (update)}}'''
+* {{Undocumented}} Added Silver and Gold [[Botkiller weapons|Botkiller]] variants.
+
+'''{{Patch name|10|9|2012}}'''
+* Added Rust, Blood, Carbonado, and Diamond Botkiller variants.
+
+'''{{Patch name|12|20|2012|major=Mecha Update}}'''
+* Added Silver and Gold Botkiller Mk. II variants.
+
+'''{{Patch name|11|21|2013|major=Two Cities Update}}'''
+* {{Undocumented}} Added [[Australium weapons|Australium]] variant.
+
+'''{{Patch name|6|18|2014|major=Love & War Update}}'''
+* Converted the Scattergun models to use the <code>c_models</code> system.
+
+'''{{Patch name|08|27|2014}}'''
+* Fixed the Australium Scattergun material looking pixelated.
+
+'''{{Patch name|03|31|2015}}'''
+* Fixed the Australium Scattergun using the fire material.
+
+'''{{Patch name|1|7|2016}}'''
+* Fixed the Australium Scattergun materials.
+}}
+
+== Unused content ==
+* An unused alternative backpack icon exists in the game files, under the {{code|backpack/weapons/w_models}} path. The used variant is located at {{code|backpack/weapons/c_models}}.
+
+== Trivia ==
+* Sound effects intended for the Scattergun, labeled <code>scatter_gun_double_shoot.wav</code>, have existed in the game files since release. The [[Force-a-Nature]] now uses these sound effects when firing.
+
+== Gallery ==
+<gallery>
+File:Scattergun 1st person.png|First-person view.
+File:Festive Scattergun 1st person red.png|[[RED]] [[Festive weapons|Festive]] variant.
+File:Festive Scattergun 1st person blu.png|[[BLU]] Festive variant.
+File:Botkiller Scattergun 1st person.png|[[Botkiller weapons|Botkiller]] variant.
+File:Australium scattergun.png|[[Australium weapons|Australium]] variant.
+File:Scattergun First Person Festivized RED.png|RED [[Festivizer|Festivized]] variant.
+File:Scattergun First Person Festivized BLU.png|BLU Festivized variant.
+File:Scattergun First Person Festivized Australium RED.png|RED Festivized Australium variant.
+File:Scattergun First Person Festivized Australium BLU.png|BLU Festivized Australium variant.
+File:Sawed off.jpg|The Scout, with conceptual Scatterguns.
+File:Standard icon Scattergun.png|Icon from the TF2 DIY kit.
+File:Unused Backpack Scattergun w_model.png|Unused Scattergun backpack icon.
+</gallery>
+
+== See also ==
+* [[Basic Scout strategy#Scattergun + reskins|Scattergun strategy]]
+* [[Festive weapons]]
+* [[Botkiller weapons]]
+* [[Australium weapons]]
+
+{{Standard Weapons Nav}}
+{{Allweapons Nav}}
+{{Scout Nav}}
+
+[[Category:Weapons using the CommunityWeapon material proxy]]

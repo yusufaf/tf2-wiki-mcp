@@ -7,6 +7,8 @@ from typing import Any, Literal
 from fastmcp import FastMCP
 
 from ..client import WikiClient
+from ..parsers.damage import parse_damage_table
+from ..parsers.infobox import plain_value
 from ..parsers.weapon import extract_weapon_stats
 
 CLASS_CATEGORY = {
@@ -30,16 +32,28 @@ ClassName = Literal[
 def register(mcp: FastMCP, client: WikiClient) -> None:
     @mcp.tool
     async def get_weapon_stats(weapon_name: str) -> dict[str, Any]:
-        """Fetch a weapon page and return structured stats parsed from its infobox.
+        """Fetch a weapon page and return its structured stats.
 
-        Returns damage, rate-of-fire, reload, clip size, attributes (+/- effects), etc.
+        `stats` comes from the item infobox: slot, classes, ammo, reload style,
+        release, and `attributes` (effect: positive/negative/neutral, text).
+        `damage` comes from the page's damage table: base / ramp-up / fall-off /
+        crit damage, healing rates, and `function_times` (attack interval,
+        reload). Values keep their units, e.g. "0.625 s", "6 / pellet".
         """
         parse = await client.parse(weapon_name, prop="wikitext") or {}
         wikitext = parse.get("wikitext") or ""
         stats = extract_weapon_stats(wikitext)
+        if stats and stats.get("attributes"):
+            attributes = stats["attributes"]
+            expanded = await client.expand_templates([a["markup"] for a in attributes])
+            stats["attributes"] = [
+                {"effect": a["effect"], "text": plain_value(text)}
+                for a, text in zip(attributes, expanded)
+            ]
         return {
             "title": parse.get("title", weapon_name),
             "stats": stats,
+            "damage": parse_damage_table(wikitext),
             "found": stats is not None,
         }
 

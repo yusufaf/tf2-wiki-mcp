@@ -1,0 +1,284 @@
+{{Other uses|this=the stock primary weapon for the Heavy|for=other miniguns|Minigun (disambiguation)}}
+{{Item infobox
+| type           = weapon
+| image          = Minigun_IMG.png
+| 3d-image-1     = Minigun
+| 3d-image-2     = Minigun Festive
+| 3d-image-4     = Minigun Festivized
+| 3d-image-6     = Minigun Australium
+| 3d-image-7     = Minigun Australium Festivized RED
+| 3d-image-8     = Minigun Australium Festivized BLU
+| 3d-image-9     = Minigun Botkiller Rust
+| 3d-image-11    = Minigun Botkiller Blood
+| 3d-image-13    = Minigun Botkiller Carbonado
+| 3d-image-14    = Minigun Botkiller Diamond
+| 3d-image-15    = Minigun Botkiller Silver Mk.I
+| 3d-image-17    = Minigun Botkiller Gold Mk.I
+| 3d-image-19    = Minigun Botkiller Silver Mk.II
+| 3d-image-21    = Minigun Botkiller Gold Mk.II
+| 3d-button-1    = default
+| 3d-button-2    = colored_pair
+| 3d-button-4    = colored_pair
+| 3d-button-6    = australium
+| 3d-button-7    = australium_half
+| 3d-button-8    = australium_half
+| 3d-button-9    = colored_pair
+| 3d-button-11   = colored_pair
+| 3d-button-13   = default_half
+| 3d-button-14   = default_half
+| 3d-button-15   = colored_pair
+| 3d-button-17   = colored_pair
+| 3d-button-19   = colored_pair
+| 3d-button-21   = colored_pair
+| 3d-viewname-1  = Default
+| 3d-viewname-2  = Festive
+| 3d-viewname-4  = Festivized
+| 3d-viewname-6  = Australium
+| 3d-viewname-7  = Australium Festivized<br>(RED)
+| 3d-viewname-8  = Australium Festivized<br>(BLU)
+| 3d-viewname-9  = Rust
+| 3d-viewname-11 = Blood
+| 3d-viewname-13 = Carbonado
+| 3d-viewname-14 = Diamond
+| 3d-viewname-15 = Silver Mk.I<br>
+| 3d-viewname-17 = Gold Mk.I<br>
+| 3d-viewname-19 = Silver Mk.II<br>
+| 3d-viewname-21 = Gold Mk.II<br>
+| used-by        = [[Heavy]]
+| slot           = primary
+| availability   = {{avail|stock|crate21-strange|crate35-festive|case93|case94|case99|case100|mvm-both-types|contract|warpaint}}
+| marketable     = yes
+| numbered       = no
+| ammo-loaded    = 200
+| ammo-carried   = {{common string|N/A}}
+| reload         = No reload
+| loadout        = yes
+  | quality      = normal
+  | item-kind    = {{item kind|Minigun}}
+  | item-level   = 1
+}}
+
+{{Hatnote|"Sasha" redirects here. For the weapon Heavy refers to as Sasha in ''[[Poker Night at the Inventory]]'', see [[Iron Curtain]].}}
+
+{{Quotation|'''The Heavy''', ''[[Meet the Heavy]]''|She weighs one hundred fifty kilograms and fires two hundred dollar, custom-tooled cartridges at ten thousand rounds per minute.<br>It costs four hundred thousand dollars to fire this weapon... for '''twelve seconds'''.|sound=Meet Heavy Sasha.wav}}
+
+The '''Minigun''', known affectionately as "'''Sasha'''" or "'''Sascha'''",<ref>[https://www.teamfortress.com/meetthedirector/?p=7 ''Meet the Director'', page 7]</ref><ref>[https://www.teamfortress.com/theshowdown/#f=42 ''The Showdown'', page 41]</ref><ref>''[[Meet the Heavy]]''</ref><ref>[https://www.teamfortress.com/post.php?id=4608 "Shh. Sascha is asleep." - TF2 Official Blog]</ref> is the default [[Weapons#heavyprimary|primary weapon]] for the [[Heavy]]. It is an enormous Gatling-style machine gun with a large rotating barrel, complete with a large white underslung [[ammo|ammunition]] case and two handles.
+
+Firing 4 bullets at the same time at a rate of 10x a second, the Minigun can quickly rip through opponents at short range. However, the [[damage]] falls off quickly over long distances and the bullets are subject to a wide cone of fire.
+
+The weapon requires 0.75 seconds to spin up and 1.15 seconds to spin down before and after firing (1.4 seconds if using alt-fire). During these periods and while firing, the Heavy cannot [[Jumping|jump]] or switch weapons, has his speed reduced to approximately 47% of his regular [[Classes#Speed|movement speed]], and cannot move at all while [[crouching]]. The spin up can be initiated in midair to avoid losing speed until landing, allowing the Heavy to jump quickly around corners while ready to fire. There is a 50% damage penalty that starts when the gun is revved, decreasing linearly over the course of one second until full damage is reached. Accuracy is also reduced for the same time, with the cone of fire tightening over one second.
+
+Players can begin spinning the barrel by holding down alt-fire {{DK|MOUSE2}}, which does not fire any ammunition until primary fire is pressed {{DK|MOUSE1|link=no}}. This can allow the Heavy to quickly respond to enemies when waiting in one position or to briefly hold his fire without fully spinning the gun down.
+
+The Minigun deals 15% less damage to a level 2 Sentry Gun, and 20% less damage to a level 3 Sentry Gun.
+
+== {{heading|Damage and function times}} ==
+{{Damage table
+| type             = [[Hitscan]]
+| damagetype       = {{common string|Bullet}}
+| rangetype        = {{common string|Ranged}}
+
+| damage           = yes
+|  base            = 9 / bullet
+|  fall off        = 4.752 / bullet
+|  ramp up         = 13.5 / bullet
+|  point blank     = {{tooltip|9-54 / 1 ammo|108 / critical damage}}<br/>{{tooltip|475-513 / second|1026 / critical damage}}
+|  medium range    = {{tooltip|5-36 / 1 ammo|27/54/81/108 / critical damage}}<br/>{{tooltip|48-285 / second|513 / critical damage}}
+|  long range      = {{tooltip|5-18 / 1 ammo|27/54 / critical damage}}<br/>{{tooltip|48-95 / second|257 / critical damage}}
+|  pellet count    = 4
+|  pellet spread   = 25
+|  crit            = 27 / bullet
+|  minicrit        = 12-18 / bullet
+
+| function times   = yes
+|  attack interval = {{tooltip|0.105|Rounded up from 0.1 seconds due to the game's tick interval of 0.015}} s
+|  windup time     = 0.75 s
+|  winddown time   = {{tooltip|1.15 s or 1.4 s|Spin down time is faster when releasing primary fire than when releasing secondary fire}}
+}}
+
+{{Weapon Demonstration}}
+
+== {{heading|Strange variant}} ==
+{{Strange item info
+ | item-type = {{item kind|Minigun}}
+ | rankson = kills
+ | festive = yes
+ | botkiller = yes
+ | australium = yes
+ | can deal damage = yes
+ | can deal gib damage = no
+ | can headshot = no
+ | can reflect projectiles = no
+ | can deal posthumous damage = no
+ | can extinguish = no
+ | can deal long range damage = yes
+ | notes =
+}}
+
+== {{heading|Related achievements}} ==
+=== {{class link|Heavy}} ===
+{{Achievement table
+| 1 = {{Show achievement|Heavy|Heavy Industry}}
+      {{Show achievement|Heavy|Marxman}}
+| 2 = {{Show achievement|Heavy|Permanent Revolution}}
+      {{Show achievement|Heavy|Rationing}}
+}}
+
+== {{heading|Update history}} ==
+{{Update history|
+'''{{Patch name|10|8|2007}}'''
+* Fixed Minigun [[Exploits|exploit]].
+
+'''{{Patch name|8|19|2008|major=Heavy Update}}'''
+* Fixed players getting stuck in a bad animation state when class switching while spinning the Minigun.
+
+'''{{Patch name|12|11|2008}}'''
+* The Minigun can now break apart the [[Demoman]]'s [[Stickybomb Launcher|stickybombs]].
+
+'''{{Patch name|8|13|2009|major=Classless Update}}'''
+* Heavies spinning their mini-guns will continue to spin when [[stun]]ned (whether the left or right mouse button is pressed).
+
+'''{{Patch name|4|28|2010}}'''
+* Minigun spin-up/down time reduced by 25%.
+* Minigun firing movement speed increased to just under half-normal (from 80 to 110).
+
+'''{{Patch name|11|19|2010}}'''
+* Fixed a Heavy exploit that let him run at full speed while shooting.
+
+'''{{Patch name|1|7|2011}}'''
+* This weapon's [[kill icon]] was updated.
+* {{Undocumented}} The spin-up and spin-down animations of the Heavy's miniguns were changed.
+
+'''{{Patch name|6|3|2011}}'''
+* Added community contributed response rules to the Minigun.
+
+'''{{Patch name|6|23|2011}}'''
+* {{Undocumented}} Added [[Strange]] quality.
+
+'''{{Patch name|12|15|2011|major=Australian Christmas 2011}}'''
+* Added [[Festive weapons|Festive]] variant.
+
+'''{{Patch name|12|19|2011}}'''
+* Festive Miniguns can now be [[Gift Wrap|gifted]].
+
+'''{{Patch name|3|1|2012}}'''
+* Refined Minigun recoil force.
+
+'''{{Patch name|8|15|2012|major=Mann vs. Machine (update)}}'''
+* {{Undocumented}} Added Silver and Gold [[Botkiller weapons|Botkiller]] variants.
+
+'''{{Patch name|10|9|2012}}'''
+* Added Rust, Blood, Carbonado, and Diamond Botkiller variants.
+
+'''{{Patch name|12|20|2012|major=Mecha Update}}'''
+* Added Silver and Gold Botkiller Mk. II variants.
+
+'''{{Patch name|4|18|2013}}'''
+* Fixed a client crash related to doing a changelevel while firing the Minigun.
+
+'''{{Patch name|11|21|2013|major=Two Cities Update}}'''
+* {{Undocumented}} Added [[Australium weapons|Australium]] variant.
+
+'''{{Patch name|6|18|2014|major=Love & War Update}}'''
+* All mini-guns now have damage and accuracy ramp up after they start firing. Full accuracy and damage is reached 1 second after firing.
+
+'''{{Patch name|7|8|2014}}'''
+* Minigun: Spinning up via secondary attack now counts toward reducing the one-second accuracy penalty.
+
+'''{{Patch name|2|11|2015|num=1}}'''
+* Fixed not being able to switch away from the Minigun while spinning down.
+
+'''{{Patch name|7|2|2015|num=1|major=Gun Mettle Update}}'''
+* Minigun damage penalty on Level 2 and Level 3 Sentry Guns slightly decreased. Level 2 Sentry resistance changed from 20% to 15% and Level 3 changed from 33% to 20%.
+* {{Undocumented}} Updated model to c_model system.
+
+'''{{Patch name|8|19|2015}}'''
+* Updated the materials for the Australium Minigun.
+
+'''{{Patch name|1|7|2016}}'''
+* Fixed the Australium Minigun materials.
+
+'''{{Patch name|10|20|2017|num=1|Jungle Inferno Update}}'''
+* The 1-second damage and accuracy penalty now applies to the first second of spun-up time, whether or not the Heavy is firing. Previously, the 1-second damage penalty would only be removed after 1 second of firing.
+* Accuracy and damage penalties now reset when the Heavy spins down, rather than when the Heavy stops firing. This means if you stay spun-up beyond one second, and fire in bursts, damage and accuracy will remain at 100%.
+
+'''{{Patch name|10|12|2022}}'''
+* Fixed a server crash related to multiple {{botignore|heavies}}{{sic}} spam firing their weapons.
+
+'''{{Patch name|10|23|2025}}'''
+* Fixed Minigun barrel movement being updated multiple times per tick (GitHub fix from Marioiscool246).
+
+'''{{Patch name|12|9|2025|major=Smissmas 2025}}'''
+* Fixed Minigun not spinning, or spinning very slowly, outside of first-person (community fix from wget)
+}}
+
+== {{heading|Unused content}} ==
+* There is a remastered version of the [[Assault Cannon (Classic)|Assault Cannon]] in the game files. In both {{code|v_minigun}} and {{code|w_minigun}}, all the textures from the Assault Cannon can be located.
+* A model of a shell casing is present in the files as {{code|miniguncasing.mdl}}, which appeared in both [[Trailer 1]] and [[Trailer 2]].
+
+== {{heading|Bugs}} ==
+* Occasionally, when the Minigun is being fired as the player dies, the weapon firing effects and sound are still shown/heard while the player is waiting to respawn. Once the player respawns, the Minigun appears to be firing upwards, it then stops "shooting", and moves up and down several times, then continues in its normal state.
+* Holding secondary fire and tapping primary fire with one bullet left causes the Minigun to play the firing animation loop despite having no ammo. This is visible in third person and by other players.
+* Sometimes, the Minigun does not spin in client view while revving up. This might happen if revving up the gun using secondary fire immediately after taunting.
+** This can be fixed by either revving or firing the gun again.
+* When holding the primary fire button during a taunt the Minigun's muzzle flash turns invisible.
+* Attempting to switch to another weapon slot immediately after unrevving the gun causes the Minigun model to be replaced with the weapon that was being switched to. Only visible client side, on the player's world model.
+
+== {{heading|Trivia}} ==
+* In ''[[Meet the Heavy]]'', the Heavy says that the Minigun weighs 150 kilograms, or roughly 330.75 pounds. A real portable {{botignore|minigun}} weighs around 39 kilograms, or roughly 86 pounds.
+* How the Minigun is revved up and fired is debatable. The Minigun poster purchasable in the [[Merchandise#Prints|Valve Store]] depicts a trigger in the far back handle. In other media sources, instead of this trigger, a small button is often shown on the front handle. Neither of these possible triggers are visible on the in-game models.
+* The Heavy claims that it costs 400,000 dollars to fire the Minigun for twelve seconds, costing 200 dollars per bullet. In-game, the Minigun fires 4 bullets every .105 second, or around 2,285 bullets per minute. This would make 12 seconds of continuous fire cost $91,428.57. In order for it to cost $400,000, the cost of each bullet would have to be $875 apiece.
+* In the Xbox 360 manual for ''[[The Orange Box]]'', and in the ''[[Meet the Heavy]]'' video description, the Minigun is referred to as the Chain Gun.<ref>[https://valvearchive.com/archive/Team%20Fortress/Team%20Fortress%202/Guides/Xbox%20360%20Game%20Manual/The_Orange_Box_-_Manual_-_360.pdf The Orange Box Manual-_xbox 360]</ref><ref>''[https://www.youtube.com/watch?v=jHgZh4GV9G0 Meet the Heavy]''</ref>
+* It is revealed in the ''[[Meet the Director]]'' comic that Heavy sleeps in a bed next to Sasha and Heavy says that he is embarrassed by how small the bed is.
+
+== {{heading|Gallery}} ==
+<gallery>
+File:Minigun 1st person.png|First-person view.
+File:Festive Minigun 1st person red.png|[[RED]] [[Festive weapons|Festive]] variant.
+File:Festive Minigun 1st person blu.png|[[BLU]] Festive variant.
+File:Minigun Festivized RED 1st person.png|RED [[Festivizer|Festivized]] variant.
+File:Minigun Festivized BLU 1st person.png|BLU Festivized variant.
+File:Australium minigun.png|[[Australium weapons|Australium]] variant.
+File:Australium minigun Festivized RED 1st person.png|RED Australium Festivized variant.
+File:Australium minigun Festivized BLU 1st person.png|BLU Australium Festivized variant.
+File:Botkiller Minigun rust 1st person.png|Rust [[Botkiller weapons|Botkiller]] variant.
+File:Botkiller Minigun blood 1st person.png|Blood Botkiller variant.
+File:Botkiller Minigun carbonado 1st person.png|Carbonado Botkiller variant.
+File:Botkiller Minigun diamond 1st person.png|Diamond Botkiller variant.
+File:Botkiller Minigun 1st person.png|Silver Botkiller Mk.I variant.
+File:Botkiller Minigun gold 1st person.png|Gold Botkiller Mk.I variant.
+File:Botkiller Minigun Silver Mk2 1st person RED.png|RED Silver Botkiller Mk.II variant.
+File:Botkiller Minigun Silver Mk2 1st person BLU.png|BLU Silver Botkiller Mk.II variant.
+File:Botkiller Minigun Gold Mk2 1st person.png|Gold Botkiller Mk.II variant.
+File:Heavystuff1 concept.jpg|Concept art of Heavy weapons.
+File:Minigun concept1.png|Minigun concept art.
+File:Minigun concept2.jpg|Minigun concept art.
+File:Minigun old concept.jpg|Minigun concept art.
+File:Standard icon Minigun.png|Icon from the ''TF2'' DIY kit.
+</gallery>
+<!-- Add these once they're in-game
+File:Botkiller Minigun Mirror 1st person.png|Mirror Botkiller.
+File:Botkiller Minigun Uranium 1st person.png|Uranium Botkiller.
+-->
+
+== {{heading|Related merchandise}} ==
+<gallery>
+File:Tf2 heavy mousepad.png|[https://store.valvesoftware.com/product.php?i=M0230 Heavy Mousepad]
+File:Minigun1.png|[https://store.valvesoftware.com/product.php?i=P0108 The Minigun Poster]
+</gallery>
+
+== {{heading|See also}} ==
+* [[Basic Heavy strategy#Minigun + reskins|Minigun strategy]]
+* [[Festive weapons]]
+* [[Botkiller weapons]]
+* [[Australium weapons]]
+* [[Iron Curtain]]
+
+== {{heading|References}} ==
+<references/>
+
+{{Standard Weapons Nav}}
+{{Allweapons Nav}}
+{{Heavy Nav}}
+
+[[Category:Weapons using the CommunityWeapon material proxy]]

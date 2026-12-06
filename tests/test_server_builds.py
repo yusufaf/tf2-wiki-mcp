@@ -70,3 +70,18 @@ async def test_live_plain_text_tools_return_content():
 
         missing = (await client.call_tool("get_page_sections", {"title": "Zzzz no such page"})).data
         assert missing["found"] is False
+
+
+@pytest.mark.live
+async def test_live_weapon_stats_have_damage_and_rendered_attributes():
+    from fastmcp import Client
+
+    mcp = build_server()
+    async with Client(mcp) as client:
+        data = (await client.call_tool("get_weapon_stats", {"weapon_name": "Direct Hit"})).data
+        assert data["found"]
+        assert data["damage"]["damage"]["base"] == "112"
+        assert data["damage"]["function_times"]["attack interval"] == "0.8 s"
+        texts = [a["text"] for a in data["stats"]["attributes"]]
+        assert "+25% damage bonus" in texts
+        assert not any("{{" in t for t in texts)

@@ -50,3 +50,23 @@ async def test_live_search_smoke():
         assert isinstance(data, list)
         assert len(data) > 0
         assert all("title" in hit for hit in data)
+
+
+@pytest.mark.live
+async def test_live_plain_text_tools_return_content():
+    """Guards against the wiki silently ignoring a param (e.g. prop=extracts)."""
+    from fastmcp import Client
+
+    mcp = build_server()
+    async with Client(mcp) as client:
+        summary = (await client.call_tool("get_page_summary", {"title": "FaN"})).data
+        assert summary["title"] == "Force-a-Nature"
+        assert "Scout" in summary["summary"]
+
+        notes = (
+            await client.call_tool("get_patch_notes", {"update_name": "October 13, 2023 Patch"})
+        ).data
+        assert notes["found"] and "Fixed" in notes["notes"]
+
+        missing = (await client.call_tool("get_page_sections", {"title": "Zzzz no such page"})).data
+        assert missing["found"] is False

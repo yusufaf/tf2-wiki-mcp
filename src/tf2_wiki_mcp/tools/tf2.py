@@ -34,10 +34,7 @@ def register(mcp: FastMCP, client: WikiClient) -> None:
 
         Returns damage, rate-of-fire, reload, clip size, attributes (+/- effects), etc.
         """
-        data = await client.query(
-            action="parse", page=weapon_name, prop="wikitext", redirects=1
-        )
-        parse = data.get("parse", {})
+        parse = await client.parse(weapon_name, prop="wikitext") or {}
         wikitext = parse.get("wikitext") or ""
         stats = extract_weapon_stats(wikitext)
         return {
@@ -82,10 +79,7 @@ def register(mcp: FastMCP, client: WikiClient) -> None:
         """Fetch a cosmetic item page and return its infobox params."""
         from ..parsers.infobox import parse_template
 
-        data = await client.query(
-            action="parse", page=name, prop="wikitext", redirects=1
-        )
-        parse = data.get("parse", {})
+        parse = await client.parse(name, prop="wikitext") or {}
         wikitext = parse.get("wikitext") or ""
         params = parse_template(wikitext, "Item infobox")
         return {
@@ -127,20 +121,8 @@ def register(mcp: FastMCP, client: WikiClient) -> None:
 
     @mcp.tool
     async def get_patch_notes(update_name: str) -> dict[str, Any]:
-        """Fetch patch notes for a named update or patch page (e.g. 'October 5, 2023 Patch')."""
-        data = await client.query(
-            action="query",
-            prop="extracts",
-            titles=update_name,
-            explaintext=1,
-            redirects=1,
-        )
-        pages = data.get("query", {}).get("pages", [])
-        if not pages:
+        """Fetch patch notes for a named update or patch page (e.g. 'October 13, 2023 Patch', 'Jungle Inferno Update')."""
+        page = await client.page_text(update_name)
+        if page is None:
             return {"title": update_name, "notes": None, "found": False}
-        page = pages[0]
-        return {
-            "title": page.get("title"),
-            "notes": page.get("extract"),
-            "found": "extract" in page,
-        }
+        return {"title": page["title"], "notes": page["text"], "found": True}

@@ -29,6 +29,7 @@ src/tf2_wiki_mcp/
   tools/tf2.py         # get_weapon_stats, list_class_loadout, get_cosmetic, list_event_items, get_patch_notes
   parsers/infobox.py   # wikitext template -> dict of params
   parsers/weapon.py    # infobox params -> structured weapon stats
+  parsers/html_text.py # rendered page HTML -> plain text
 ```
 
 `build_server()` instantiates one shared `WikiClient` and passes it into each module's `register(mcp, client)`. Tools take the client by injection rather than reaching for a global, which is what lets tests build a server without opening a connection.
@@ -37,7 +38,9 @@ src/tf2_wiki_mcp/
 
 **Two tool tiers, deliberately.** `tools/generic.py` is a thin MediaWiki passthrough — it works for any page and never assumes TF2 structure. `tools/tf2.py` is domain-specific and returns *parsed* data. When the wiki changes its templates, generic tools keep working and only the TF2 tier breaks. Put anything schema-dependent in the TF2 tier; keep the generic tier dumb.
 
-**`WikiClient.query()` is the only way to reach the API.** It merges in `format=json`, `formatversion=2`, and `maxlag`, then retries once on 429 / `Retry-After` with a capped sleep. MediaWiki's `maxlag` is a politeness protocol — under replication lag the API asks clients to back off, and ignoring it gets you blocked. A `WikiError` is raised for API-level errors (which arrive with HTTP 200 and an `error` key, so `raise_for_status()` alone is not enough).
+**`WikiClient.query()` is the only way to reach the API.** It merges in `format=json`, `formatversion=2`, and `maxlag`, then retries once on 429 / `Retry-After` with a capped sleep. MediaWiki's `maxlag` is a politeness protocol — under replication lag the API asks clients to back off, and ignoring it gets you blocked. A `WikiError` is raised for API-level errors (which arrive with HTTP 200 and an `error` key, so `raise_for_status()` alone is not enough). API `warnings` are logged: MediaWiki answers an unknown param or value with a warning and an otherwise-normal response, so a tool can silently return nothing. `WikiClient.parse()` wraps `action=parse` with `redirects=1` and returns `None` for `missingtitle`; tools turn that into `found: false` rather than raising.
+
+**The wiki has no TextExtracts extension.** `prop=extracts` is ignored there (check `meta=siteinfo&siprop=extensions` before relying on any extension's API). Plain text comes from `WikiClient.page_text()`, which renders via `action=parse` and runs `parsers/html_text.py`; it drops page chrome (infobox sidebar, navboxes, 3D viewer, TOC) but keeps collapsed tables and galleries, which hold real content on some pages; headings come out as `##`, table rows as `cell | cell`.
 
 **Parsing is two-stage: wikitext → params → stats.** `parsers/infobox.py` uses `mwparserfromhell` to pull a template's parameters into a flat dict. `parsers/weapon.py` then interprets those params. This split matters because wiki editors rename and reorder infobox params constantly — a break is almost always in the interpretation stage, not the extraction stage, and the two are separately testable. `tests/test_parsers.py` runs on captured wikitext fixtures, so parser changes are verifiable without touching the network.
 

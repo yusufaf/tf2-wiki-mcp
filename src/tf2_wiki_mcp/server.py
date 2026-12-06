@@ -14,6 +14,8 @@ Start with `search_wiki` to discover page titles, then `get_page_summary` for
 quick context or `get_page` for full content. For weapons, prefer
 `get_weapon_stats` which returns structured damage/attribute data. For class
 overviews use `list_class_loadout`. Content is fetched live from the wiki.
+Page titles follow redirects; a result with `found: false` means the page
+doesn't exist, so search for the right title instead of retrying.
 """
 
 
@@ -27,15 +29,8 @@ def build_server() -> FastMCP:
     @mcp.resource("tf2wiki://main")
     async def main_page() -> str:
         """Lead-section summary of the TF2 Wiki main page."""
-        data = await client.query(
-            action="query",
-            prop="extracts",
-            titles="Main Page",
-            exintro=1,
-            explaintext=1,
-        )
-        pages = data.get("query", {}).get("pages", [])
-        return pages[0].get("extract", "") if pages else ""
+        page = await client.page_text("Main Page", lead_only=True)
+        return page["text"] if page else ""
 
     @mcp.prompt
     def analyze_loadout(

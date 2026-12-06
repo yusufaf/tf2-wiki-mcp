@@ -132,3 +132,26 @@ def test_weapon_stats_drop_display_noise_and_keep_attribute_markup():
 
 def test_extract_weapon_stats_returns_none_without_infobox():
     assert extract_weapon_stats("just prose, no template") is None
+
+
+def test_damage_table_section_flag_set_to_no_closes_the_group():
+    wikitext = (
+        "{{Damage table\n| type = Melee\n| damage = yes\n| base = 40\n"
+        "| healing = no\n| note = top-level again\n| function times = yes\n"
+        "| attack interval = 0.8 s\n}}"
+    )
+    assert parse_damage_table(wikitext) == {
+        "type": "Melee",
+        "damage": {"base": "40"},
+        "note": "top-level again",
+        "function_times": {"attack interval": "0.8 s"},
+    }
+
+
+def test_weapon_numeric_fields_keep_qualifiers():
+    stats = extract_weapon_stats(
+        "{{Item infobox|type=weapon|ammo-loaded={{tooltip|6|+2 with attribute}}|ammo-carried=32}}"
+    )
+    assert stats is not None
+    assert stats["ammo-loaded"] == "6 (+2 with attribute)"
+    assert stats["ammo-carried"] == 32

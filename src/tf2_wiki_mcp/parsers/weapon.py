@@ -48,12 +48,12 @@ def extract_weapon_stats(wikitext: str) -> dict[str, Any] | None:
 
 
 def _coerce_number(value: str) -> Any:
+    """Return an int/float only when the whole value is a number.
+
+    Anything with a qualifier ("6 (+2 with attribute)", "10-20") stays a string
+    so the qualifier isn't silently dropped.
+    """
     cleaned = re.sub(r"[,\s]", "", value)
-    m = re.match(r"^-?\d+(?:\.\d+)?", cleaned)
-    if not m:
+    if not re.fullmatch(r"-?\d+(?:\.\d+)?", cleaned):
         return value
-    token = m.group(0)
-    try:
-        return int(token) if "." not in token else float(token)
-    except ValueError:
-        return value
+    return float(cleaned) if "." in cleaned else int(cleaned)

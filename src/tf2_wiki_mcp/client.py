@@ -118,17 +118,21 @@ class WikiClient:
             return None
         return {"title": parse.get("title", page), "text": html_to_text(parse.get("text") or "")}
 
-    async def expand_templates(self, snippets: list[str]) -> list[str]:
+    async def expand_templates(self, snippets: list[str], *, title: str | None = None) -> list[str]:
         """Expand several wikitext snippets in one `action=expandtemplates` call.
 
-        Returns the expanded wikitext of each snippet, in order.
+        `title` sets the page context (`{{PAGENAME}}` etc.). Returns the expanded
+        wikitext of each snippet, in order; raises WikiError if they can't be
+        split back apart.
         """
         if not snippets:
             return []
+        params: dict[str, Any] = {"title": title} if title else {}
         data = await self.query(
             action="expandtemplates",
             prop="wikitext",
             text=_EXPAND_SEP.join(snippets),
+            **params,
         )
         expanded = data.get("expandtemplates", {}).get("wikitext", "")
         parts = expanded.split(_EXPAND_SEP)

@@ -2,14 +2,17 @@
 
 from __future__ import annotations
 
+import logging
 from typing import Any, Literal
 
 from fastmcp import FastMCP
 
-from ..client import WikiClient
+from ..client import WikiClient, WikiError
 from ..parsers.damage import parse_damage_table
 from ..parsers.infobox import plain_value
 from ..parsers.weapon import extract_weapon_stats
+
+logger = logging.getLogger(__name__)
 
 CLASS_CATEGORY = {
     "scout": "Category:Scout",
@@ -41,20 +44,28 @@ def register(mcp: FastMCP, client: WikiClient) -> None:
         reload). Values keep their units, e.g. "0.625 s", "6 / pellet".
         """
         parse = await client.parse(weapon_name, prop="wikitext") or {}
+        title = parse.get("title", weapon_name)
         wikitext = parse.get("wikitext") or ""
         stats = extract_weapon_stats(wikitext)
+        damage = parse_damage_table(wikitext)
         if stats and stats.get("attributes"):
             attributes = stats["attributes"]
-            expanded = await client.expand_templates([a["markup"] for a in attributes])
+            markups = [a["markup"] for a in attributes]
+            try:
+                expanded = await client.expand_templates(markups, title=title)
+            except WikiError:
+                # Rendering is enrichment; keep the parsed stats and damage.
+                logger.warning("Attribute expansion failed for %s", title, exc_info=True)
+                expanded = markups
             stats["attributes"] = [
                 {"effect": a["effect"], "text": plain_value(text)}
                 for a, text in zip(attributes, expanded)
             ]
         return {
-            "title": parse.get("title", weapon_name),
+            "title": title,
             "stats": stats,
-            "damage": parse_damage_table(wikitext),
-            "found": stats is not None,
+            "damage": damage,
+            "found": stats is not None or damage is not None,
         }
 
     @mcp.tool
